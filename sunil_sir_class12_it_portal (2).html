@@ -1,0 +1,1501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Class 12 Maharashtra State Board Information Technology Science learning portal with chapter-wise topics and W3Schools coding references.">
+<title>SUNIL SIR – CLASS 12 IT SMART LEARNING PORTAL</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;600;700&display=swap');
+:root{--bg:#f3f5fb;--white:#fff;--ink:#171b3a;--muted:#5d6485;--line:#dfe3f1;--blue:#3b45d1;--cyan:#eceeff;--green:#0f7a57;--c:var(--blue);--head:'Bricolage Grotesque','Segoe UI',sans-serif}
+.dark{--bg:#0e1022;--white:#181b33;--ink:#eceefc;--muted:#a3a9c9;--line:#2d3154;--blue:#9ea6ff;--cyan:#242850;--green:#5fd3a2}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:76px}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'Figtree','Segoe UI',sans-serif}
+h1,h2,h3,.ch-title,.stats b,.num{font-family:var(--head);line-height:1.2}
+header{background:#1b1f5c;color:#fff;padding:52px 20px 56px;border-bottom:6px solid #ffc53d}
+.wrap,main{max-width:1040px;margin:auto}
+.brand{font-weight:700;color:#ffc53d;font-size:18px}
+h1{font-size:clamp(32px,6vw,54px);font-weight:800;margin:8px 0;max-width:16ch}
+header p{margin:0;color:#cdd1fb}
+nav{position:sticky;top:0;z-index:5;display:flex;gap:6px;overflow-x:auto;justify-content:safe center;padding:10px 12px;background:var(--white);border-bottom:1px solid var(--line)}
+nav a,.btn{font:600 14px 'Figtree','Segoe UI',sans-serif;white-space:nowrap;border:1px solid var(--line);border-radius:10px;padding:9px 14px;background:var(--white);color:var(--ink);text-decoration:none;cursor:pointer}
+nav a{border-color:transparent}nav a:hover,.btn:hover{background:var(--cyan);border-color:var(--blue)}
+.btn.primary{background:#3b45d1;border-color:#3b45d1;color:#fff}
+:focus-visible{outline:3px solid #ffa600;outline-offset:2px}
+main{padding:28px 16px 70px}
+.panel{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:24px;margin-bottom:22px}
+.panel h2{margin:0 0 10px;font-size:24px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin:18px 0}
+.stats span{background:var(--cyan);border-radius:12px;padding:12px 16px;color:var(--muted)}
+.stats b{display:block;font-size:32px;color:var(--blue)}
+progress{width:100%;height:12px;accent-color:var(--green)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
+.grid .btn{min-width:0;width:100%;padding:13px 14px}
+a.btn,.revcard{white-space:normal}
+.toolbar{margin:30px 0 8px}
+.search{width:100%;padding:15px 18px;font:16px 'Figtree','Segoe UI',sans-serif;border:2px solid var(--line);border-radius:14px;background:var(--white);color:var(--ink)}
+.info{font-size:14px;color:var(--muted)}
+#chapters{margin-bottom:28px}
+.chapter{background:var(--white);border:1px solid var(--line);border-left:7px solid var(--c);border-radius:14px;margin:12px 0;overflow:hidden}
+.chapter:nth-of-type(2){--c:#c2467a}.chapter:nth-of-type(3){--c:#b7791f}.chapter:nth-of-type(4){--c:#0f8a8a}.chapter:nth-of-type(5){--c:#7a4fd0}.chapter:nth-of-type(6){--c:#2e8540}
+summary{cursor:pointer}
+.chapter summary{list-style:none;display:flex;align-items:center;gap:14px;padding:18px}
+.chapter summary::-webkit-details-marker{display:none}
+.chapter summary:after{content:"+";font-size:26px;color:var(--muted)}.chapter[open] summary:after{content:"−"}
+.num{display:grid;place-items:center;width:44px;height:44px;flex-shrink:0;border-radius:12px;background:var(--c);color:#fff;font-size:18px}
+.ch-title{font-size:18px;font-weight:700}.ch-sub{font-size:13px;color:var(--muted)}
+.count{margin-left:auto;font-size:13px;font-weight:700;color:var(--muted);white-space:nowrap}
+.topics{padding:0 18px 10px}
+.topic{display:flex;align-items:center;gap:12px;padding:12px 4px;border-top:1px solid var(--line)}
+.topic input{width:21px;height:21px;flex-shrink:0;accent-color:var(--green)}
+.topic-name{flex:1}.topic.done .topic-name{color:var(--muted);text-decoration:line-through}
+.link{white-space:nowrap;font-size:13px;font-weight:700;text-decoration:none;color:var(--blue);background:var(--cyan);padding:7px 12px;border-radius:9px}
+.no-link{font-size:12px;color:var(--muted);text-align:right;max-width:150px}
+.extra{padding:4px 18px 20px}
+textarea{display:block;width:100%;min-height:100px;margin:8px 0;padding:12px;font:inherit;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink)}
+.extra>.btn{margin-bottom:12px}
+.q{border:1px solid var(--line);border-radius:12px;margin:14px 0 0;padding:14px;min-width:0}
+.q legend{float:left;width:100%;font-weight:700}
+.q label{display:block;clear:both;padding:9px 10px;border-radius:8px;cursor:pointer}.q label:hover{background:var(--cyan)}
+.q .ok{background:rgba(19,134,91,.22)}.q .bad{background:rgba(210,60,60,.22)}
+.why{clear:both;font-size:14px;color:var(--muted)}
+input.btn{cursor:text;max-width:100%}
+#questions>.btn{margin-top:14px}
+#revision details{border-top:1px solid var(--line);padding:12px 0}#revision>.grid{margin-bottom:16px}
+#revision summary{font-weight:700;color:var(--blue)}
+.revcard{text-align:left;border-left:5px solid var(--blue)}
+.note{background:var(--cyan);border-radius:12px;padding:14px 16px;font-size:14px}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:20px 16px 80px}
+#top{position:fixed;right:16px;bottom:16px}
+body.solo nav,body.solo header,body.solo footer,body.solo main>:not(.show){display:none!important}
+@media(max-width:600px){header{padding:32px 18px}nav{justify-content:flex-start}.panel{padding:18px}.topic{flex-wrap:wrap}.topic .link,.no-link{margin-left:33px;text-align:left;max-width:none}.topic-name{flex:1 1 calc(100% - 40px)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{nav,header .btn,.toolbar,.btn,.quiz,#practice{display:none!important}body{background:#fff;color:#000}.topic{break-inside:avoid}}
+.tabs{display:flex;gap:8px;padding:0 18px 14px}.tabs .btn{flex:1}
+.off{display:none}.pracs{padding:0 18px 16px}
+.prac{display:flex;gap:12px;align-items:flex-start;padding:12px 4px;border-top:1px solid var(--line);cursor:pointer}
+.prac input{width:21px;height:21px;flex-shrink:0;accent-color:var(--green)}
+.prac.done span{color:var(--muted);text-decoration:line-through}
+@media print{.off{display:block}.tabs{display:none}}
+.topic{flex-wrap:wrap}.more{flex-basis:100%;padding-left:33px}
+.more summary{color:var(--blue);font-weight:700;font-size:14px;width:max-content;padding:4px 0}
+.more ul{margin:6px 0;padding:12px 14px 12px 32px;background:var(--bg);border-radius:12px;font-size:15px}
+.more h4{margin:12px 0 4px;font-size:15px}.more p{margin:6px 0;font-size:15px}
+.more pre{margin:6px 0;padding:12px;background:#171b3a;color:#eef;border-radius:10px;overflow-x:auto;font-size:13px}
+.sol{margin:0 0 8px 33px}.sol summary{color:var(--blue);font-weight:700;font-size:14px;width:max-content;padding:4px 0}
+.sol p{margin:6px 0;font-size:15px}.sol pre{margin:6px 0;padding:12px;background:#171b3a;color:#eef;border-radius:10px;overflow-x:auto;font-size:13px}
+.desc{flex-basis:100%;margin:-4px 0 4px;padding-left:33px;font-size:14.5px;color:var(--muted)}
+.more li{margin:3px 0}.more h5{margin:10px 0 2px;font-size:14px;color:var(--c)}
+#imp details{border-top:1px solid var(--line);padding:10px 0}#imp summary{font-weight:700;color:var(--blue)}
+.out{background:var(--cyan);border-left:4px solid var(--green);padding:10px 12px;border-radius:8px}
+.sol iframe{display:block;width:100%;height:280px;margin-top:8px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.sol .btn{margin:8px 8px 0 0}.sol .ed{font-size:13px;color:var(--muted);margin-top:8px}
+.solrow{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 8px}
+.solrow .btn{margin:0;padding:10px 18px;border-radius:12px}.btn.soft{background:var(--cyan);border-color:transparent;font-weight:700}
+.pdesc{margin:-6px 0 4px 37px;font-size:14.5px;color:var(--muted)}
+#pyq details{border-top:1px solid var(--line);padding:10px 0}#pyq summary{font-weight:700;color:var(--blue)}
+#pyq ol{padding-left:26px}#pyq li{margin:12px 0}.chips{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.opts{list-style:none;padding:0;margin:4px 0;display:flex;flex-wrap:wrap;gap:2px 18px;font-size:15px}
+.ans{background:var(--cyan);border-left:4px solid var(--green);padding:6px 10px;border-radius:8px;margin-top:6px;font-weight:600}
+.sm{padding:5px 12px;font-size:13px;margin-top:6px}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.wa{display:inline-block;margin-top:18px;padding:11px 20px;border-radius:12px;background:#0f7a4a;color:#fff;font-weight:700;text-decoration:none;border:2px solid #fff3}
+.wa:hover{background:#0b6a3f}
+.brand{font-size:15px;letter-spacing:.2px}header h1{max-width:none;margin:10px 0 12px}header .sub{max-width:44ch;font-size:18px;line-height:1.55}
+.brand{font-size:17px}header h1{font-size:clamp(26px,4.8vw,44px)}
+.wa{display:inline-flex;align-items:center;gap:10px}
+header .pre{margin-top:12px;font-size:16px;font-weight:600;color:#fff}header .pre+h1{margin-top:4px}
+header .brand{font-size:clamp(22px,4.2vw,30px);font-weight:800;letter-spacing:0}
+header .sub{max-width:none;font-size:clamp(13px,1.7vw,18px)}
+nav{gap:8px;padding:12px 14px;scrollbar-width:none}nav::-webkit-scrollbar{display:none}
+nav a{border-radius:999px;padding:10px 18px;color:var(--muted);font-weight:600;border:1px solid transparent;transition:background .15s,color .15s}
+nav a:hover{background:var(--cyan);border-color:transparent;color:var(--ink)}
+nav a.active{background:var(--cyan);color:var(--blue);font-weight:700;box-shadow:inset 0 0 0 1px var(--line)}
+nav .btn{border-radius:999px;padding:10px 18px}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <div class="brand">Sunil Sir’s smart learning portal</div>
+  <div class="pre">As per Maharashtra State Board Pattern</div>
+  <h1>Class 12 Information Technology (Science)</h1>
+  <p class="sub">Clear theory notes, working SOP practicals, chapter tests, and quick revision — designed for phone-first self study.</p>
+  <a class="wa" href="https://wa.me/917588637465" target="_blank" rel="noopener" aria-label="WhatsApp 7588637465 for more details"><svg class="walogo" viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>For more details WhatsApp: 7588637465</span></a>
+ </div>
+</header>
+<nav aria-label="Main menu"><a href="#dash">🏠 Dashboard</a><a href="#chapters">📚 Chapters</a><a href="#questions">✍️ Questions</a><a href="#pyq">🗂️ PYQ</a><a href="#imp">⭐ Important</a><button class="btn" id="theme"></button><button class="btn" onclick="print()">🖨️ Print</button></nav>
+<main>
+ <section class="panel" id="dash"><h2>👋 Welcome, student!</h2><p>Study a chapter, tick each finished topic, write notes, then take the test. Your work is saved in this browser.</p>
+<div class="stats"><span><b id="nc"></b>chapters</span><span><b id="nt"></b>topics</span><span><b id="nd"></b>completed</span><span><b id="np"></b>progress</span></div><progress id="bar" max="100" aria-label="Course progress"></progress></section>
+ <div class="toolbar">
+  <input id="search" class="search" type="search" placeholder="Search chapters or topics…" aria-label="Search chapters or topics">
+  <span class="info">Open a chapter, then choose Theory or Practicals.</span>
+ </div>
+
+ <section id="chapters">
+  <details class="chapter" open>
+   <summary><span class="num">01</span><span><span class="ch-title">Advanced Web Designing</span><br><span class="ch-sub">HTML5 · CSS · Web page elements</span></span></summary>
+   <div class="topics">
+    <div class="topic"><span class="topic-name">Forms in HTML5 and input elements</span><a class="link" href="https://www.w3schools.com/html/html_forms.asp" target="_blank" rel="noopener">View Code ↗</a></div>
+    <div class="topic"><span class="topic-name">Input types and attributes</span><a class="link" href="https://www.w3schools.com/html/html_form_input_types.asp" target="_blank" rel="noopener">View Code ↗</a></div>
+    <div class="topic"><span class="topic-name">The &lt;meta&gt; tag</span><a class="link" href="https://www.w3schools.com/tags/tag_meta.asp" target="_blank" rel="noopener">View Code ↗</a></div>
+    <div class="topic"><span class="topic-name">CSS syntax, properties and types</span><a class="link" href="https://www.w3schools.com/css/" target="_blank" rel="noopener">View Code ↗</a></div>
+    <div class="topic"><span class="topic-name">CSS selectors</span><a class="link" href="https://www.w3schools.com/css/css_selectors.asp" target="_blank" rel="noopener">View Code ↗</a></div>
+    <div class="topic"><span class="topic-name">Ordered, unordered and description lists</span><a class="link" href="https://www.w3schools.com/html/html_lists.asp" target="_blank" rel="noopener">View Code ↗</a></div>
+    <div class="topic"><span class="topic-name">Audio and video in HTML5</span><a class="link" href="https://www.w3schools.com/html/html_media.asp" target="_blank" rel="noopener">View Code ↗</a></div>
+    <div class="topic"><span class="topic-name">Image maps</span><a class="link" href="https://www.w3schools.com/html/html_images_imagemap.asp" target="_blank" rel="noopener">View Code ↗</a></div>
+    <div class="topic"><span class="topic-name">Inline frames (iframe)</span><a class="link" href="https://www.w3schools.com/html/html_iframe.asp" target="_blank" rel="noopener">View Code ↗</a></div>
+    <div class="topic"><span class="topic-name">Website hosting</span><a class="link" href="https://www.w3schools.com/whatis/" target="_blank" rel="noopener">W3Schools ↗</a></div>
+   </div>
+  </details>
+
+  <details class="chapter">
+   <summary><span class="num">02</span><span><span class="ch-title">Introduction to SEO</span><br><span class="ch-sub">Search Engine Optimization</span></span></summary>
+   <div class="topics">
+    <div class="topic"><span class="topic-name">Introduction to SEO</span><a class="link" href="https://www.w3schools.com/seo/" target="_blank" rel="noopener">W3Schools ↗</a></div>
+    <div class="topic"><span class="topic-name">Types and techniques of SEO</span><a class="link" href="https://www.w3schools.com/seo/" target="_blank" rel="noopener">W3Schools ↗</a></div>
+    <div class="topic"><span class="topic-name">Optimizing website content and structure</span><a class="link" href="https://www.w3schools.com/html/html_head.asp" target="_blank" rel="noopener">Related HTML ↗</a></div>
+    <div class="topic"><span class="topic-name">SEO audit</span><span class="no-link">Concept topic · no direct coding demo</span></div>
+   </div>
+  </details>
+
+  <details class="chapter">
+   <summary><span class="num">03</span><span><span class="ch-title">Advanced JavaScript</span><br><span class="ch-sub">Programming · Objects · Events</span></span></summary>
+   <div class="topics">
+    <div class="topic"><span class="topic-name">Switch case and looping structures</span><a class="link" href="https://www.w3schools.com/js/js_switch.asp" target="_blank" rel="noopener">View Code ↗</a></div>
+    <div class="topic"><span class="topic-name">JavaScript objects</span><a class="link" href="https://www.w3schools.com/js/js_objects.asp" target="_blank" rel="noopener">View Code ↗</a></div>
+    <div class="topic"><span class="topic-name">JavaScript events</span><a class="link" href="https://www.w3schools.com/js/js_events.asp" target="_blank" rel="noopener">View Code ↗</a></div>
+    <div class="topic"><span class="topic-name">JavaScript built-in objects</span><a class="link" href="https://www.w3schools.com/js/js_objects.asp" target="_blank" rel="noopener">View Code ↗</a></div>
+   </div>
+  </details>
+
+  <details class="chapter">
+   <summary><span class="num">04</span><span><span class="ch-title">Emerging Technologies</span><br><span class="ch-sub">IoT · Cloud Computing · AI · 5G</span></span></summary>
+   <div class="topics">
+    <div class="topic"><span class="topic-name">Internet of Things (IoT)</span><span class="no-link">Theory topic · no direct W3Schools chapter</span></div>
+    <div class="topic"><span class="topic-name">Cloud computing</span><span class="no-link">Theory topic · no direct W3Schools chapter</span></div>
+    <div class="topic"><span class="topic-name">Artificial Intelligence (AI)</span><span class="no-link">Theory topic · no direct W3Schools chapter</span></div>
+    <div class="topic"><span class="topic-name">5G technology</span><span class="no-link">Theory topic · no direct W3Schools chapter</span></div>
+   </div>
+  </details>
+
+  <details class="chapter">
+   <summary><span class="num">05</span><span><span class="ch-title">Server-Side Scripting (PHP)</span><br><span class="ch-sub">PHP · Strings · Arrays · Functions</span></span></summary>
+   <div class="topics">
+    <div class="topic"><span class="topic-name">Introduction to PHP and server-side scripting</span><a class="link" href="https://www.w3schools.com/php/" target="_blank" rel="noopener">View Code ↗</a></div>
+    <div class="topic"><span class="topic-name">First PHP sample program</span><a class="link" href="https://www.w3schools.com/php/php_syntax.asp" target="_blank" rel="noopener">View Code ↗</a></div>
+    <div class="topic"><span class="topic-name">PHP string functions</span><a class="link" href="https://www.w3schools.com/php/php_string.asp" target="_blank" rel="noopener">View Code ↗</a></div>
+    <div class="topic"><span class="topic-name">PHP arrays</span><a class="link" href="https://www.w3schools.com/php/php_arrays.asp" target="_blank" rel="noopener">View Code ↗</a></div>
+    <div class="topic"><span class="topic-name">PHP user-defined functions</span><a class="link" href="https://www.w3schools.com/php/php_functions.asp" target="_blank" rel="noopener">View Code ↗</a></div>
+   </div>
+  </details>
+
+  <details class="chapter">
+   <summary><span class="num">06</span><span><span class="ch-title">E-Commerce and E-Governance</span><br><span class="ch-sub">Online business · Payments · Security</span></span></summary>
+   <div class="topics">
+    <div class="topic"><span class="topic-name">Introduction and definition of E-Commerce</span><span class="no-link">Theory topic · no direct coding demo</span></div>
+    <div class="topic"><span class="topic-name">E-Commerce trade cycle and forms</span><span class="no-link">Theory topic · no direct coding demo</span></div>
+    <div class="topic"><span class="topic-name">Modes of payment</span><span class="no-link">Theory topic · no direct coding demo</span></div>
+    <div class="topic"><span class="topic-name">E-Commerce technology</span><a class="link" href="https://www.w3schools.com/php/" target="_blank" rel="noopener">Related PHP ↗</a></div>
+    <div class="topic"><span class="topic-name">E-Governance</span><span class="no-link">Theory topic · no direct coding demo</span></div>
+    <div class="topic"><span class="topic-name">Security measures in E-Commerce</span><a class="link" href="https://www.w3schools.com/php/php_form_validation.asp" target="_blank" rel="noopener">Related PHP ↗</a></div>
+   </div>
+  </details>
+ </section>
+
+ <section class="panel quiz" id="questions"><h2>✍️ Practice questions</h2>
+<div class="grid"><select class="btn" id="pc" aria-label="Chapter"></select><select class="btn" id="pt" aria-label="Topic"></select></div>
+<div id="tabs" style="display:flex;gap:6px;flex-wrap:wrap;margin-top:10px"></div><p id="ps" role="status"></p><div id="pl"></div></section>
+ <section class="panel" id="revision"><h2>⚡ Quick revision</h2><details open><summary>Chapter 1: Advanced Web Designing</summary><h3>1. Forms in HTML5</h3><ol><li>Forms collect user input; HTML5 adds input types that also help validation.</li><li>New types: color, date, datetime-local, month, week, time, email, number, range, search, tel, url; image and file are also used.</li><li>range has a default scale of 0 to 100.</li><li>Restrictions: disabled, readonly, required, min, max, pattern (regular expression), placeholder, autocomplete, autofocus, multiple.</li><li>height and width are used with type="image"; id identifies an element and class applies a style.</li></ol><h3>2. Meta tag</h3><ol><li>&lt;meta&gt; is a singular tag placed between &lt;head&gt; and &lt;/head&gt;; its data is not displayed.</li><li>name can be author, description, keywords or copyright; content gives the value.</li><li>charset declares character encoding, for example UTF-8.</li><li>http-equiv="refresh" with content="5" reloads the page every 5 seconds.</li></ol><h3>3. CSS</h3><ol><li>A rule has a selector and a declaration block of property: value pairs.</li><li>Types: inline (style attribute), internal or embedded (&lt;style&gt; in head), external (.css file joined with &lt;link&gt;).</li><li>Selectors: element, id (#), class (.), element with class (p.intro), universal (*), group (h1, h2, p).</li><li>Common properties: color, background-color, font-family, font-size, font-weight, text-align, text-decoration, padding, border, margin-left.</li><li>position: static (default), relative, absolute, fixed.</li><li>float: left, right, none. display: inline, block, inline-block, none.</li></ol><h3>4. Lists</h3><ol><li>&lt;ol&gt; attributes: type (1, a, A, i, I), start, reversed.</li><li>&lt;ul&gt; marker is set with list-style-type: disc, circle, square or none.</li><li>&lt;dl&gt; is a definition list with &lt;dt&gt; (term) and &lt;dd&gt; (definition).</li><li>A nested list is a list inside another list.</li></ol><h3>5. Audio and video</h3><ol><li>Audio formats: mp3, aac, ogg. Video formats: mp4, ogg, webm.</li><li>Attributes: src, controls, autoplay, loop, muted; video also has width, height, poster, preload.</li><li>&lt;source&gt; gives alternative files so the browser can pick one it can play.</li></ol><h3>6. Image map and iframe</h3><ol><li>An image map is one image with several clickable areas called hotspots.</li><li>&lt;img usemap="#name"&gt; links to &lt;map name="name"&gt;, which holds &lt;area&gt; tags.</li><li>&lt;area&gt; attributes: shape (rect, circle, poly, default), coords, href, alt.</li><li>rect needs 4 numbers, circle 3, and poly one x,y pair for each corner.</li><li>&lt;iframe&gt; embeds another document; attributes: src, height, width, name, srcdoc.</li></ol><h3>7. Website hosting</h3><ol><li>Web hosting provides storage space on a web server so a site is available on the internet.</li><li>A web host is a company that owns and manages web servers.</li><li>Textbook types: shared, free and dedicated hosting.</li><li>Steps: get web space, upload files (home page index.html), get a domain name, point the domain to the server.</li></ol></details><details open><summary>Chapter 2: Introduction to SEO</summary><h3>1. Introduction and types</h3><ol><li>SEO is designing a website so that it ranks high in search results and gets more visitors.</li><li>It is a part of search engine marketing. Examples of search engines: Google, Yahoo, Bing.</li><li>On-page SEO: good content, keywords in the right places, a suitable title for every page.</li><li>Off-page SEO: link building, submitting to directories and search engines, link exchange.</li></ol><h3>2. Techniques</h3><ol><li>White hat (approved): relevant content, well-labelled images, relevant links, good spelling, standard HTML, unique titles.</li><li>Black hat (not approved): duplicate content, invisible text, keyword stuffing, cloaking or redirecting, unrelated links.</li></ol><h3>3. Optimizing a website</h3><ol><li>Start with &lt;!DOCTYPE html&gt; and nest tags in the correct order.</li><li>Title: up to about 60 characters. Meta description: about 70 to 160 characters.</li><li>Use headings &lt;h1&gt; to &lt;h6&gt; and give every image an alt attribute.</li><li>Keywords: research them with tools such as Google Keyword Planner.</li><li>Social bookmarking saves and shares links and helps build backlinks.</li><li>SMO (Social Media Optimization) promotes the site through social networks, blogs and forums.</li><li>A backlink is a link from another website; it works like a vote of confidence.</li><li>Speed and mobile friendliness affect ranking.</li><li>robots.txt tells search engines which pages not to crawl.</li></ol><h3>4. SEO audit</h3><ol><li>An audit checks the health of a website and suggests improvements.</li><li>Tools named in the textbook: SEOmator and SEOptimer.</li><li>It checks title, meta description, headings, content, links, speed, usability, security and social links.</li></ol></details><details open><summary>Chapter 3: Advanced JavaScript</summary><h3>1. Basics</h3><ol><li>JavaScript is a lightweight, interpreted, object-based, case-sensitive, platform-independent scripting language.</li><li>It supports events, validates input in the browser and handles date and time.</li><li>Client-side scripts run in the browser; server-side scripts (PHP, ASP.NET, Python) run on the web server.</li></ol><h3>2. Switch and loops</h3><ol><li>switch(expression) compares the value with each case; break exits and default is optional.</li><li>for(initialization; condition; iteration) repeats while the condition is true.</li><li>while checks before the body; do...while runs the body at least once.</li><li>break leaves a loop; continue jumps to the next repetition.</li></ol><h3>3. Objects and DOM</h3><ol><li>An object has properties (state) and methods (behaviour), accessed with the dot operator.</li><li>Objects are built-in (Math, String, Date) or user-defined; new creates an instance.</li><li>DOM (Document Object Model) is a programming interface to read and change a document, standardised by W3C.</li><li>document members: head, title, URL, body, write(), writeln(), getElementById().</li><li>innerHTML gets or changes the content of an element.</li><li>window is the top object: alert(), confirm(), prompt(), open(), close(), focus(), blur(), print(), setTimeout().</li></ol><h3>4. Events</h3><ol><li>onblur, onfocus, onchange, onselect, onsubmit, onreset, onload, onunload.</li><li>Mouse and keyboard: onclick, onmouseover, onmouseout, onmousemove, onkeypress, onkeydown, onkeyup.</li></ol><h3>5. Built-in objects</h3><ol><li>String: length, charAt(), indexOf(), lastIndexOf(), substr(), substring(), trim(), toLowerCase(), toUpperCase().</li><li>Math: abs(), cbrt(), ceil(), floor(), max(), min(), pow(), random() (0 up to but below 1), sqrt().</li><li>Date: getDate(), getDay(), getMonth() (0 to 11), getFullYear(), getHours(), getTime().</li><li>Number: MIN_VALUE, MAX_VALUE, NaN, isInteger(), parseInt(), parseFloat(), toFixed().</li><li>Array: concat(), find(), forEach(), indexOf(), push(), pop(), reverse(), sort(), copyWithin(); index starts at 0.</li></ol></details><details open><summary>Chapter 4: Emerging Technologies</summary><h3>1. Internet of Things</h3><ol><li>IoT is a network of physical devices with electronics, software, sensors, actuators and connectivity.</li><li>Advantages: efficient use of resources, less human effort, time saving, better data collection, security.</li><li>Disadvantages: privacy risk and complexity.</li><li>Applications: smart lighting, thermostats, locks, security cameras and traffic signals.</li></ol><h3>2. Cloud computing</h3><ol><li>On-demand network access to a shared pool of computing resources.</li><li>IaaS gives servers, storage and networking (AWS EC2, Azure VM, Google Compute Engine).</li><li>PaaS gives a platform to develop, test and host applications.</li><li>SaaS delivers ready software over the internet by subscription (Google G Suite, Dropbox).</li><li>Deployment: public (shared), private (selected users, behind a firewall), hybrid (both).</li><li>Benefits: cost saving, reliability, mobility.</li></ol><h3>3. Artificial Intelligence</h3><ol><li>AI creates machines that work and react like humans.</li><li>Sub-fields: machine learning, neural networks, deep learning, cognitive computing, computer vision, natural language processing.</li><li>Advantages: fewer human errors, digital assistance, faster decisions, daily applications.</li><li>Disadvantages: high cost and unemployment.</li></ol><h3>4. 5G</h3><ol><li>Fifth generation cellular network, expected to be many times faster than 4G LTE.</li><li>It can use millimetre waves, which carry much data over short distances but are easily blocked.</li><li>The area is divided into cells; it supports up to a million devices per square kilometre.</li><li>Applications: online games, automated vehicles, virtual classrooms.</li></ol></details><details open><summary>Chapter 5: Server-Side Scripting (PHP)</summary><h3>1. Introduction and features</h3><ol><li>PHP (Hypertext Preprocessor) is an open-source server-side scripting language that can be embedded in HTML.</li><li>It needs a PHP parser, a web server and a browser.</li><li>Features: simple, interpreted, fast, free, platform independent, loosely typed, error reporting.</li><li>Variable names are case-sensitive; keywords, function names and class names are not.</li></ol><h3>2. First program and variables</h3><ol><li>Code is written between &lt;?php and ?&gt; and saved as a .php file in the server root (for example htdocs).</li><li>echo "Hello World!"; displays text.</li><li>A variable starts with $, then a letter or underscore.</li><li>Scopes: local, global (use the global keyword inside a function) and static (keeps its value).</li><li>Data types: String, Integer, Float, Boolean, Array, NULL; var_dump() shows the type.</li><li>Comments: // or # for one line, /* */ for several.</li></ol><h3>3. Control structures</h3><ol><li>if and if...else make decisions.</li><li>for repeats; foreach goes through each item of an array.</li></ol><h3>4. String functions</h3><ol><li>strlen(), str_word_count(), strrev(), strpos(), str_replace().</li><li>substr(), substr_count(), strtolower(), ucwords(), trim().</li></ol><h3>5. Arrays and functions</h3><ol><li>Indexed arrays use numbers from 0; count() gives the number of elements.</li><li>Associative arrays use named keys: array("English" =&gt; 75).</li><li>Multidimensional arrays contain other arrays.</li><li>A user-defined function starts with the keyword function and runs when it is called.</li></ol><h3>6. Forms and database</h3><ol><li>Form data is sent by GET or POST and read with $_GET and $_POST.</li><li>The input's name attribute is the key, for example $_POST["email"].</li><li>A PHP program can connect to a database server, run queries and then close the connection.</li></ol></details><details open><summary>Chapter 6: E-Commerce and E-Governance</summary><h3>1. E-Commerce</h3><ol><li>E-Commerce (Electronic Commerce) is buying and selling goods or services on the internet.</li><li>Advantages: available all the time, wide reach, lower cost, easy comparison.</li><li>Disadvantages: security risk, no personal touch, delivery time.</li><li>Types: B2C, B2B, C2C, C2B.</li><li>Common forms include M-Commerce (by mobile) and social commerce.</li></ol><h3>2. Trade cycle</h3><ol><li>It is the series of exchanges between customer and supplier in a commercial transaction.</li><li>Pre-sales: search and negotiate.</li><li>Execution: order and delivery.</li><li>Settlement: invoice and payment.</li><li>After-sales: warranty and service.</li></ol><h3>3. Payments and EDI</h3><ol><li>Payment modes: credit card, debit card, mobile payment, bank transfer, e-wallet.</li><li>EDI is the electronic exchange of business information in a standard format, without paper.</li><li>Purchase orders and invoices are common EDI documents.</li></ol><h3>4. E-Governance</h3><ol><li>Use of information technology in government processes and services.</li><li>Aim: simple, moral, accountable and transparent governance.</li><li>Types: G2C (citizens), G2B (business), G2G (governments).</li></ol><h3>5. Security measures</h3><ol><li>Use encryption, HTTPS, digital signatures, firewalls and strong passwords.</li><li>Never share an OTP or PIN.</li></ol></details></section>
+ <div class="note"><strong>Teacher's note:</strong> W3Schools links are supplementary coding references, not official Maharashtra Board textbook content. Some syllabus topics are theoretical and do not have a direct W3Schools coding tutorial.</div>
+</main>
+<footer>Class 12 Information Technology · Science Stream · Learning Portal</footer>
+<a class="btn primary" id="top" href="#">↑ Back to Top</a>
+<script type="text/plain" id="bank">
+Which tag creates an HTML form?|<form>|<input>|<table>|<fieldset>|The form tag wraps all form controls.
+Which input type hides typed characters?|password|text|hidden|secure|password masks the characters.
+Which attribute shows a hint inside an empty field?|placeholder|value|title|alt|The hint disappears when you type.
+Which attribute makes a field compulsory?|required|readonly|disabled|checked|The form will not submit while it is empty.
+Where is the meta tag placed?|Inside head|Inside body|After html|Inside footer|It holds information about the page.
+Which CSS selector targets an id?|#name|.name|*name|@name|# selects by id, a dot selects by class.
+Which tag makes a description list?|<dl>|<ul>|<ol>|<li>|dl uses dt for terms and dd for descriptions.
+Which attribute shows audio play and pause buttons?|controls|autoplay|loop|muted|controls displays the built-in player.
+Which tag defines a clickable region in an image map?|<area>|<map>|<img>|<region>|area sits inside map and sets shape and coords.
+Which tag embeds another web page?|<iframe>|<frame>|<embedpage>|<window>|An iframe is an inline frame.
+##
+What does SEO stand for?|Search Engine Optimization|Search Engine Operation|Site Engine Optimization|Search Entry Option|SEO improves visibility in search results.
+The main aim of SEO is to get more|organic traffic|paid advertisements|server storage|email spam|Organic visits are unpaid.
+Which is an on-page technique?|Writing a good title tag|Getting backlinks|Social media sharing|Guest posting elsewhere|On-page work is done within your site.
+Which is an off-page technique?|Building backlinks|Editing headings|Adding alt text|Improving URLs|Backlinks come from other sites.
+White hat SEO means|following search engine guidelines|hiding text|buying fake links|copying content|It is the ethical approach.
+Which is a black hat practice?|Keyword stuffing|Original content|Mobile-friendly design|Fast loading|Stuffing tries to trick search engines.
+Which attribute describes an image to search engines?|alt|src|width|border|alt gives a text description.
+A search engine crawler|visits and reads web pages|designs web pages|sells domains|blocks visitors|Crawled pages can then be indexed.
+An SEO audit is used to|find problems affecting search performance|delete a website|register a domain|encrypt payments|It checks the health of a site.
+Which file tells search engines which pages not to crawl?|robots.txt|style.css|index.html|favicon.ico|It excludes pages from crawling.
+##
+Which statement exits a switch case?|break|continue|stop|exit case|Without break, execution falls through.
+Which case runs when nothing matches?|default|else|other|final|default is the fallback.
+Which loop always runs at least once?|do...while|for|while|for...in|Its condition is checked after the body.
+How many times does for(i=0;i<5;i++) run?|5|4|6|0|i takes values 0 to 4.
+How do you read property name of object s?|s.name|s->name|s::name|s(name)|JavaScript uses dot notation.
+Which event occurs when a user clicks?|onclick|onload|onchange|onkeyup|onclick responds to mouse clicks.
+Which event occurs when a page finishes loading?|onload|onfocus|onsubmit|onclick|onload fires after loading.
+Which is a built-in object?|Math|Student|Marks|College|Math is provided by JavaScript.
+What does Math.round(4.6) return?|5|4|4.6|6|It rounds to the nearest integer.
+What does "IT".length return?|2|1|3|0|length counts characters.
+##
+IoT stands for|Internet of Things|Internet of Tools|Interface of Things|Integration of Technology|It connects physical objects to a network.
+Which device reads physical data in IoT?|Sensor|Monitor|Keyboard|Printer|Sensors measure things like temperature.
+Which is a cloud service model?|SaaS|HTML|LAN|USB|SaaS means Software as a Service.
+Which model provides virtual servers and storage?|IaaS|SaaS|PaaS|DaaS only|IaaS supplies infrastructure.
+A cloud open to the general public is a|public cloud|private cloud|hybrid cloud|local cloud|Providers share it among many customers.
+Which cloud mixes public and private?|Hybrid|Community|Personal|Single|Hybrid combines both.
+AI means machines that|perform tasks needing human intelligence|only store files|print faster|replace electricity|Examples are reasoning and recognition.
+Machine learning lets systems|learn from data|run without hardware|avoid all errors|work without input|It is a branch of AI.
+5G refers to|fifth generation mobile network|5 GB memory|5 GHz processor|five gateways|G stands for generation.
+A key benefit of 5G is|much higher speed|shorter cables|no need for towers|unlimited battery|It is expected to be many times faster than 4G.
+##
+PHP code runs on the|server|browser|printer|router|Only the output goes to the browser.
+PHP code begins with|<?php|<php>|<script>|<%php|PHP blocks end with ?>.
+A PHP variable starts with|$|#|&|@|For example, $name.
+Which statement displays output?|echo|document.write|printf only|show|echo sends text to the page.
+Which function returns string length?|strlen()|count()|length()|size()|strlen counts bytes in a string.
+Which operator joins strings?|.|+|&|,|The dot is concatenation.
+Which function reverses a string?|strrev()|reverse()|str_back()|revstr()|strrev returns it reversed.
+An array with named keys is|associative|indexed|numeric only|static|It stores key and value pairs.
+Which function counts array elements?|count()|strlen()|total()|length()|count returns the number of elements.
+Which keyword defines a user function?|function|def|func|method|Write function, then the name.
+##
+E-Commerce means|buying and selling over electronic networks|only sending email|designing hardware|government voting|Trade happens online.
+An online store selling to a shopper is|B2C|B2B|C2C|G2G|Business to Consumer.
+Two individuals trading on a resale site is|C2C|B2B|B2C|G2C|Consumer to Consumer.
+A manufacturer selling to a wholesaler online is|B2B|C2B|C2C|G2E|Both are businesses.
+Which is usually the first trade cycle stage?|Searching for a product or supplier|Payment|Delivery|After-sales service|Pre-sales comes first.
+Which is an electronic payment mode?|UPI|Barter|Postal letter|Paper token|UPI transfers money digitally.
+E-Governance uses ICT to|deliver government services|sell only private goods|replace all laws|make games|It improves access and transparency.
+G2C means|Government to Citizen|Government to Company|Group to Consumer|Goods to Customer|Services go to citizens.
+HTTPS protects data by|encryption|compression|deleting it|printing it|TLS encrypts the connection.
+A digital signature helps verify|sender identity and integrity|screen size|internet speed|file colour|It shows who signed and detects changes.
+</script>
+<script>
+// ===== Storage (safe even if the browser blocks it) =====
+const store={get(k,d){try{return JSON.parse(localStorage.getItem('itp_'+k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem('itp_'+k,JSON.stringify(v))}catch(e){}}};
+const $=s=>document.querySelector(s), chapters=[...document.querySelectorAll('.chapter')], topics=[...document.querySelectorAll('.topic')];
+const make=(tag,props,parent)=>{const e=Object.assign(document.createElement(tag),props);parent&&parent.append(e);return e};
+// ===== Theme =====
+function theme(dark){document.documentElement.classList.toggle('dark',dark);$('#theme').textContent=dark?'☀️ Light':'🌙 Dark';store.set('dark',dark)}
+$('#theme').onclick=()=>theme(!document.documentElement.classList.contains('dark'));
+theme(store.get('dark',false));
+// ===== Progress =====
+const done=store.get('done',{});
+function progress(){const n=topics.filter(t=>t.classList.contains('done')).length,p=Math.round(n*100/topics.length);
+$('#nc').textContent=chapters.length;$('#nt').textContent=topics.length;$('#nd').textContent=n;$('#np').textContent=p+'%';$('#bar').value=p}
+// ===== Quiz =====
+const bank=$('#bank').textContent.trim().split('\n##\n').map(c=>c.split('\n').map(l=>l.split('|')));
+function quiz(box,c){
+  box.textContent='';make('h3',{textContent:'📝 Chapter test (10 marks)'},box);
+  const list=bank[c].map((q,i)=>{const f=make('fieldset',{className:'q'},box);make('legend',{textContent:(i+1)+'. '+q[0]},f);
+    q.slice(1,5).map(t=>[Math.random(),t]).sort((a,b)=>a[0]-b[0]).forEach(([,t])=>{const l=make('label',{},f);make('input',{type:'radio',name:'c'+c+'q'+i,value:t},l);l.append(' '+t)});
+    return{f,q}});
+  const result=make('p',{role:'status'},box), submit=make('button',{className:'btn primary',textContent:'Submit test'},box);
+  make('button',{className:'btn',textContent:'Retake test',onclick:()=>quiz(box,c)},box);
+  submit.onclick=()=>{let marks=0;list.forEach(({f,q})=>{
+      f.querySelectorAll('input').forEach(r=>{r.disabled=true;if(r.value===q[1])r.parentNode.className='ok';else if(r.checked)r.parentNode.className='bad';if(r.checked&&r.value===q[1])marks++});
+      make('p',{className:'why',textContent:'Correct answer: '+q[1]+'. '+q[5]},f)});
+    submit.disabled=true;result.textContent='Score: '+marks+' / '+list.length+' ('+Math.round(marks*100/list.length)+'%)'};
+}
+// ===== Build checkboxes, notes and tests for each chapter =====
+chapters.forEach((ch,c)=>{
+  ch.querySelectorAll('.topic').forEach((t,i)=>{const key=c+'-'+i;
+    const box=make('input',{type:'checkbox',checked:!!done[key],ariaLabel:'Completed: '+t.querySelector('.topic-name').textContent});
+    t.prepend(box);t.classList.toggle('done',box.checked);
+    box.onchange=()=>{done[key]=box.checked;t.classList.toggle('done',box.checked);store.set('done',done);progress()}});
+  const extra=make('div',{className:'extra'},ch);
+  make('h3',{textContent:'🗒️ My notes'},extra);
+  const area=make('textarea',{value:store.get('note'+c,''),placeholder:'Write your notes here. They save as you type.',ariaLabel:'Notes for chapter '+(c+1)},extra);
+  area.oninput=()=>store.set('note'+c,area.value);
+  make('button',{className:'btn',textContent:'Clear notes',onclick:()=>{if(confirm('Clear the notes for this chapter?')){area.value='';store.set('note'+c,'')}}},extra);
+  const holder=make('div',{className:'quiz'},extra), body=make('div',{});
+  make('button',{className:'btn primary',textContent:'Start chapter test',onclick:e=>{quiz(body,c);e.target.remove()}},holder);holder.append(body);
+});
+progress();
+// ===== Search chapter titles and topics =====
+$('#search').addEventListener('input',e=>{const q=e.target.value.trim().toLowerCase();
+  chapters.forEach(ch=>{const text=[...ch.querySelectorAll('summary,.topic-name')].map(x=>x.textContent).join(' ').toLowerCase();ch.hidden=!text.includes(q);if(q&&!ch.hidden)ch.open=true})});
+// ===== Print every chapter opened =====
+let wasOpen=[];
+addEventListener('beforeprint',()=>{wasOpen=chapters.map(c=>c.open);chapters.forEach(c=>c.open=true)});
+addEventListener('afterprint',()=>chapters.forEach((c,i)=>c.open=wasOpen[i]));
+</script>
+<script type="text/plain" id="qbank">
+F|The ____ tag is used to create a form.|form
+M|Which TWO are form elements?|input;textarea|meta;iframe
+T|A form can collect user input.|True
+@
+F|Input type ____ allows only one choice from a group.|radio
+M|Which THREE are input types?|email;date;number|paragraph;table;heading
+T|The readonly attribute lets users edit a field.|False
+@
+F|Meta tags are written inside the ____ section.|head
+T|Meta data is displayed in the page body.|False
+M|Which attribute sets character encoding in meta?|charset|href;src;alt
+@
+F|CSS stands for Cascading Style ____.|sheets;sheet
+M|Which THREE are types of CSS?|Inline;Internal;External|Remote;Binary;Hidden
+T|Inline CSS uses the style attribute.|True
+@
+F|A class selector begins with a ____ symbol.|.;dot
+M|Which TWO are CSS selectors?|id selector;class selector|loop selector;event selector
+T|The * selector matches all elements.|True
+M|Which THREE are CSS position values?|static;fixed;absolute|nested;dynamic;dock
+@
+F|The ____ tag defines a list item.|li
+T|<ol> creates a numbered list by default.|True
+M|Which TWO tags are used inside <dl>?|<dt>;<dd>|<li>;<tr>
+@
+F|The ____ tag is used to play sound.|audio
+M|Which THREE are video formats supported in HTML5?|MP4;WebM;Ogg|DOCX;PDF;ZIP
+T|The loop attribute repeats a video.|True
+@
+F|The usemap attribute links an image to a ____ tag.|map
+M|Which THREE are area shapes?|rect;circle;poly|star;cube;line
+T|The coords attribute sets the clickable area.|True
+@
+F|The src attribute of an ____ gives the page to embed.|iframe
+T|An iframe can have height and width.|True
+M|Which attribute names an iframe as a link target?|name|alt;rel;type
+@
+F|Storing a website on a server is called web ____.|hosting
+M|Which TWO are types of hosting?|Shared hosting;Dedicated hosting|Printed hosting;Keyboard hosting
+T|A hosted website can be accessed over the internet.|True
+@
+F|SEO stands for Search Engine ____.|optimization;optimisation
+T|SEO aims to improve ranking in search results.|True
+M|Which TWO are search engines?|Google;Bing|MySQL;Apache
+@
+F|Building backlinks is ____-page SEO.|off
+M|Which THREE are on-page techniques?|Title tags;Meta description;Headings|Backlinks;Guest posting elsewhere;Social shares
+T|Keyword stuffing is white hat SEO.|False
+@
+F|The ____ tag sets the page title.|title
+M|Which TWO improve a website for SEO?|Clear headings;Mobile-friendly layout|Hidden text;Copied content
+T|Social bookmarking can help create backlinks.|True
+@
+F|A check of a site's SEO health is called an SEO ____.|audit
+T|An SEO audit can find broken links.|True
+M|Which THREE are checked in an SEO audit?|Page speed;Broken links;Meta tags|Monitor size;Keyboard type;Office furniture
+@
+F|The ____ statement ends a case in switch.|break
+M|Which THREE are JavaScript loops?|for;while;do...while|repeat;until;foreach-next
+T|A while loop checks its condition after the body.|False
+@
+F|The ____ keyword is used to create a new object.|new
+T|An object can contain functions.|True
+M|Which TWO are types of objects in JavaScript?|Built-in objects;User-defined objects|Compiled objects;Printed objects
+@
+F|The ____ event occurs when a field value changes.|onchange
+M|Which THREE are mouse events?|onclick;onmouseover;onmouseout|onload;onsubmit;onkeyup
+T|onsubmit is used with forms.|True
+@
+F|Math.____(16) returns 4.|sqrt
+M|Which THREE are built-in objects?|String;Date;Array|Student;School;Teacher
+T|String indexes start at 0.|True
+@
+F|IoT stands for Internet of ____.|Things
+M|Which TWO are used in IoT systems?|Sensors;Actuators|Chalk;Stapler
+T|IoT devices can share data over a network.|True
+@
+F|SaaS means Software as a ____.|service
+M|Which THREE are cloud service models?|IaaS;PaaS;SaaS|LAN;WAN;MAN
+T|A private cloud serves one organisation.|True
+@
+F|AI stands for Artificial ____.|intelligence
+T|Machine learning is a part of AI.|True
+M|Which TWO are uses of AI?|Speech recognition;Image recognition|Holding paper;Sharpening pencils
+@
+F|5G is the ____ generation of mobile networks.|fifth;5th
+M|Which TWO are features of 5G?|Higher speed;Support for very many devices|No electricity needed;No devices needed
+T|5G is slower than 3G.|False
+@
+F|PHP is a ____-side scripting language.|server
+M|Which TWO are server-side technologies?|PHP;ASP.NET|HTML;CSS
+T|PHP code can be embedded in HTML.|True
+@
+F|The ____ statement is commonly used to print output in PHP.|echo;print
+T|PHP statements end with a semicolon.|True
+M|Which is a PHP file extension?|.php|.html;.css;.js
+@
+F|The ____() function gives the length of a string.|strlen
+M|Which THREE are PHP string functions?|strlen();strrev();strpos()|sort();count();max()
+T|strtolower() converts text to lowercase.|True
+@
+F|The first index of an indexed array is ____.|0;zero
+M|Which THREE are PHP array types?|Indexed;Associative;Multidimensional|Circular;Binary;Printed
+T|sort() arranges an array in ascending order.|True
+@
+F|A user-defined function begins with the keyword ____.|function
+T|A PHP function can return a value.|True
+M|Which keyword sends a value back from a function?|return|echo;break;exit
+@
+F|E-Commerce means ____ commerce.|electronic
+M|Which TWO are advantages of E-Commerce?|24x7 availability;Wider reach|Touching goods before buying;No internet needed
+T|E-Commerce can sell services.|True
+@
+F|B2C means Business to ____.|consumer;customer
+M|Which THREE are forms of E-Commerce?|B2B;B2C;C2C|A2Z;H2O;MP4
+T|Delivery is part of the trade cycle.|True
+@
+F|UPI stands for Unified Payments ____.|interface
+M|Which THREE are electronic payment modes?|Credit card;Net banking;UPI|Barter;Verbal promise;Postal letter
+T|A debit card takes money from a bank account.|True
+@
+F|EDI stands for Electronic Data ____.|interchange
+T|A web server is used in E-Commerce.|True
+M|Which TWO are used to build online stores?|Databases;Server-side scripts|Scissors;Glue
+@
+F|G2C means Government to ____.|citizen;citizens
+M|Which THREE are E-Governance models?|G2C;G2B;G2G|B2C;C2C;B2B
+T|E-Governance can improve transparency.|True
+@
+F|Converting data into secret code is called ____.|encryption
+M|Which TWO protect online transactions?|SSL/TLS;Digital signature|Sharing OTP;Public password
+T|You should share your OTP with callers.|False
+</script>
+<script>
+// ===== Practice questions: filter by chapter, topic and type =====
+(()=>{
+const blocks=document.querySelector('#qbank').textContent.trim().split('\n@\n');
+let n=0;const all=[];
+chapters.forEach((ch,c)=>ch.querySelectorAll('.topic-name').forEach((name,t)=>{
+  blocks[n++].split('\n').forEach(line=>{const [k,q,a,w]=line.split('|');
+    all.push({c,t,q,a:a.split(';').filter(Boolean),w:w&&w.split(';').filter(Boolean),type:k==='M'?'M'+a.split(';').filter(Boolean).length:k})})}));
+// ";" also ends PHP/JS statements, so empty pieces are dropped above
+// Reuse the chapter-test questions as extra single-answer MCQs
+bank.forEach((qs,c)=>qs.forEach(q=>all.push({c,t:-1,q:q[0],a:[q[1]],w:q.slice(2,5),type:'M1'})));
+const pc=$('#pc'),pt=$('#pt'),types=[['F','Fill in the blanks'],['T','True or false'],['M1','MCQ: 1 correct'],['M2','MCQ: 2 correct'],['M3','MCQ: 3 correct']];
+let type='F',right=0,tried=0;
+chapters.forEach((ch,c)=>pc.add(new Option(ch.querySelector('.ch-title').textContent,c)));
+const clean=x=>x.toLowerCase().replace(/[<>()\s]/g,'').replace(/(.)\.$/,'$1');
+function topicList(){pt.length=0;pt.add(new Option('All topics','all'));chapters[pc.value].querySelectorAll('.topic-name').forEach((x,i)=>pt.add(new Option(x.textContent,i)))}
+function show(){
+  right=tried=0;$('#ps').textContent='';const box=$('#pl');box.textContent='';
+  [...$('#tabs').children].forEach(b=>{b.classList.toggle('primary',b.dataset.k===type);b.setAttribute('aria-pressed',b.dataset.k===type)});
+  const list=all.filter(x=>x.c==pc.value&&(pt.value==='all'||x.t==pt.value)&&x.type===type);
+  if(!list.length)make('p',{textContent:'No question of this type here. Choose another type, or "All topics".'},box);
+  list.forEach((x,i)=>{const f=make('fieldset',{className:'q'},box);make('legend',{textContent:(i+1)+'. '+x.q},f);
+    const multi=x.type==='M2'||x.type==='M3';let field;
+    if(x.type==='F')field=make('input',{className:'btn',placeholder:'Type your answer',ariaLabel:'Answer'},make('label',{},f));
+    else{const opts=x.type==='T'?['True','False']:[...x.a,...x.w].sort(()=>Math.random()-.5);
+      opts.forEach(o=>{const l=make('label',{},f);make('input',{type:multi?'checkbox':'radio',name:'p'+i,value:o},l);l.append(' '+o)})}
+    const msg=make('p',{className:'why'});
+    const btn=make('button',{className:'btn',textContent:'Check answer'},f);f.append(msg);
+    btn.onclick=()=>{const picked=field?(field.value.trim()?[field.value]:[]):[...f.querySelectorAll('input:checked')].map(e=>e.value);
+      if(!picked.length||(multi&&picked.length!==x.a.length)){msg.textContent=multi?'Select exactly '+x.a.length+' options.':'Answer the question first.';return}
+      const ok=field?x.a.some(a=>clean(a)===clean(field.value)):picked.length===x.a.length&&picked.every(v=>x.a.includes(v));
+      btn.disabled=true;f.querySelectorAll('input').forEach(e=>{e.disabled=true;if(!field&&x.a.includes(e.value))e.parentNode.className='ok';else if(e.checked&&!field)e.parentNode.className='bad'});
+      msg.textContent=(ok?'✅ Correct. ':'❌ Not correct. ')+'Answer: '+(field?x.a[0]:x.a.join(', '));
+      right+=ok;tried++;$('#ps').textContent='Score: '+right+' / '+tried}});
+}
+types.forEach(([k,label])=>{const b=make('button',{className:'btn',textContent:label,onclick:()=>{type=k;show()}},$('#tabs'));b.dataset.k=k});
+make('button',{className:'btn',textContent:'🔁 Try again',onclick:show},$('#questions'));
+pc.onchange=()=>{topicList();show()};pt.onchange=show;topicList();show();
+})();
+</script>
+<script>
+// ===== Every menu tab opens in its own window =====
+const view=(location.hash.match(/^#view-(dash|chapters|practice|questions|revision)$/)||[])[1];
+if(view){
+  document.body.classList.add('solo');
+  (view==='chapters'?['.toolbar','#chapters']:['#'+view]).forEach(q=>$(q).classList.add('show'));
+  document.title=view.charAt(0).toUpperCase()+view.slice(1)+' | Sunil Sir';
+  const bar=make('p',{});$('main').prepend(bar);bar.className='show';
+  // Home: show the full portal in this window
+  make('button',{className:'btn primary',textContent:'🏠 Home',onclick:()=>{window.name='';location.href=location.href.split('#')[0]}},bar);
+  make('button',{className:'btn',textContent:'✖ Close window',onclick:()=>close()},bar);
+}else{
+  document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',e=>{
+    const name=a.getAttribute('href').slice(1);
+    const w=window.open(location.href.split('#')[0]+'#view-'+name,'itp_'+name,'width=900,height=700,scrollbars=yes');
+    if(w){e.preventDefault();w.focus()}  // if blocked, the link scrolls to the section instead
+  }));
+}
+// Keep open windows in step with each other
+addEventListener('storage',e=>{
+  if(!e.key)return;
+  if(e.key==='itp_dark')theme(store.get('dark',false));
+  if(e.key==='itp_done'){
+    Object.assign(done,store.get('done',{}));
+    chapters.forEach((ch,c)=>ch.querySelectorAll('.topic').forEach((t,i)=>{const on=!!done[c+'-'+i];t.querySelector('input').checked=on;t.classList.toggle('done',on)}));
+    progress();
+  }
+  const m=e.key.match(/^itp_note(\d+)$/);
+  if(m)chapters[m[1]].querySelector('textarea').value=store.get('note'+m[1],'');
+});
+</script>
+<script>
+// ===== Revision dashboard: one card per chapter =====
+(()=>{
+  const box=document.querySelector('#revision'), parts=[...box.querySelectorAll('details')];
+  const dash=document.createElement('div');dash.className='grid';
+  const card=(text,fn)=>{const b=document.createElement('button');b.type='button';b.className='btn revcard';b.textContent=text;b.onclick=fn;dash.append(b);return b};
+  parts.forEach(d=>card('📘 '+d.querySelector('summary').textContent,()=>{
+    parts.forEach(x=>x.open=x===d);                 // open only the chosen chapter
+    d.scrollIntoView({behavior:'smooth',block:'start'});
+  }));
+  card('📚 Show all chapters',()=>parts.forEach(x=>x.open=true));
+  box.querySelector('h2').after(dash);
+  addEventListener('beforeprint',()=>parts.forEach(x=>x.open=true));
+})();
+</script>
+<script>
+// Per-chapter progress and empty search message
+(()=>{
+const counts=chapters.map(ch=>make('span',{className:'count'},ch.querySelector('summary')));
+const update=()=>chapters.forEach((ch,i)=>counts[i].textContent=ch.querySelectorAll('.topic.done').length+'/'+ch.querySelectorAll('.topic').length+' done');
+const none=make('p',{hidden:true,textContent:'No chapter or topic matches. Try a shorter word, such as “CSS” or “PHP”.'},$('#chapters'));
+$('#search').addEventListener('input',()=>none.hidden=chapters.some(c=>!c.hidden));
+new MutationObserver(update).observe($('#chapters'),{subtree:true,attributes:true,attributeFilter:['class']});
+update();
+})();
+</script>
+<script>
+// Theory and Practicals tabs (textbook SOP list)
+(()=>{
+const sop={
+0:['html','Any 5',['Create a website using HTML5 and CSS','Design a web page layout using HTML and CSS','Create interlinked web pages with an external style sheet','Create a website using HTML5 semantic tags and CSS','Use audio on web pages with HTML5','Use video on web pages with HTML5','Navigate from an image using a client-side image map']],
+2:['js','Any 4',['Change document colours with JavaScript','Validate a form','Count the vowels in a string','Check whether a string is a palindrome','Convert temperature between Celsius and Fahrenheit','Calculate average marks and grade','Find the difference between two dates in days']],
+4:['php','Any 3',['Check whether a person is eligible to vote','Count the vowels in a string accepted from an HTML form','Perform operations on an associative array','Store and display marks using an array','Store and display marks using foreach','Calculate an electricity bill','Insert roll number and student name into a database (PostgreSQL)']]};
+const tryit={html:'https://www.w3schools.com/html/tryit.asp?filename=tryhtml_basic',js:'https://www.w3schools.com/js/tryit.asp?filename=tryjs_myfirst',php:'https://www.w3schools.com/php/phptryit.asp?filename=tryphp_intro'};
+const pdone=store.get('prac',{}),boxes={};
+chapters.forEach((ch,c)=>{
+  const theory=make('div',{});theory.append(ch.querySelector('.topics'),ch.querySelector('.extra'));
+  const prac=make('div',{className:'pracs off'}),tabs=make('div',{className:'tabs'});
+  const buttons=['📖 Theory','💻 Practicals'].map((label,i)=>make('button',{type:'button',className:i?'btn':'btn primary',textContent:label,onclick:()=>{
+    theory.classList.toggle('off',i!==0);prac.classList.toggle('off',i!==1);
+    buttons.forEach((b,j)=>{b.classList.toggle('primary',i===j);b.setAttribute('aria-pressed',i===j)})}},tabs));
+  ch.append(tabs,theory,prac);
+  if(!sop[c]){make('p',{textContent:'The textbook has no skill oriented practical for this chapter. Study it from the Theory tab.'},prac);return}
+  const [lang,need,list]=sop[c];
+  make('p',{textContent:need+' of these practicals go in your journal (minimum 12 across all three chapters). Tick each one you finish.'},prac);
+  list.forEach((text,i)=>{const key=c+'-'+i,row=make('label',{className:'prac'},prac),box=make('input',{type:'checkbox',checked:!!pdone[key]},row);
+    make('span',{textContent:'SOP '+(i+1)+': '+text},row);row.classList.toggle('done',box.checked);boxes[key]=box;
+    box.onchange=()=>{pdone[key]=box.checked;row.classList.toggle('done',box.checked);store.set('prac',pdone)}});
+  make('a',{className:'btn',textContent:'Open code editor',href:tryit[lang],target:'_blank',rel:'noopener'},prac);
+});
+$('#search').addEventListener('input',e=>{const q=e.target.value.trim().toLowerCase();if(!q)return;
+  chapters.forEach(ch=>{if(ch.querySelector('.pracs').textContent.toLowerCase().includes(q)){ch.hidden=false;ch.open=true}});
+  const none=$('#chapters>p');if(none)none.hidden=chapters.some(c=>!c.hidden)});
+addEventListener('storage',e=>{if(e.key!=='itp_prac')return;Object.assign(pdone,store.get('prac',{}));
+  for(const k in boxes){boxes[k].checked=!!pdone[k];boxes[k].parentNode.classList.toggle('done',!!pdone[k])}});
+})();
+</script>
+<script type="text/plain" id="theory">
+HTML5 adds form controls that also help to validate input.|Restrictions include required, disabled, readonly, min, max, pattern and placeholder.|autofocus puts the cursor in a field on page load; multiple allows several email addresses or files.
+New input types: color, date, datetime-local, month, week, time, email, number, range, search, tel, url, file and image.|range runs from 0 to 100 by default.|id identifies one element; class is used to apply a style.
+<meta> is a singular tag placed inside <head>; its data is not shown on the page.|name (author, description, keywords, copyright) is paired with content.|charset sets character encoding, such as UTF-8.|http-equiv="refresh" with content="5" reloads the page every 5 seconds.
+CSS describes how HTML elements are displayed.|A rule has a selector and a declaration block of property: value pairs.|Types: inline (style attribute), internal (<style> in head) and external (.css file joined by <link>).|position: static, relative, absolute, fixed. float: left, right, none.
+Element selector picks a tag, #name picks an id and .name picks a class.|p.intro picks only paragraphs with class intro.|* picks every element; h1, h2, p is a group selector.
+<ol> makes an ordered list; its attributes are type, start and reversed.|<ul> makes a bulleted list; style it with list-style-type (disc, circle, square, none).|<dl> holds terms <dt> and definitions <dd>.|A list inside another list is a nested list.
+<audio> and <video> play media without Flash.|Audio formats: mp3, aac, ogg. Video formats: mp4, ogg, webm.|Common attributes: src, controls, autoplay, loop, muted. Video adds width, height, poster and preload.|<source> offers alternative files.
+An image with several clickable areas (hotspots) is an image map.|<img usemap="#name"> connects to <map name="name">.|<area> uses shape, coords, href and alt.|rect needs 4 values, circle 3, and poly an x,y pair for each corner.
+<iframe> shows another document inside the page.|Attributes: src, height, width, name and srcdoc.
+Web hosting provides storage on a web server so a site is available on the Internet.|A web host is a company that owns and manages web servers.|Types: shared, free and dedicated hosting.|Name the home page index.html, upload the files and connect a domain name.
+SEO means Search Engine Optimization: designing a site to rank high in search results.|It is part of search engine marketing and increases visitors.|Search engines include Google, Yahoo and Bing.
+On-page SEO: good content, well-placed keywords and suitable page titles.|Off-page SEO: link building, directory submission and link exchange.|White hat methods are approved: relevant content, labelled images, unique titles.|Black hat methods are not: duplicate content, invisible text, keyword stuffing, cloaking.
+Start with <!DOCTYPE html> and nest tags correctly.|Keep the title up to 60 characters and the meta description 70 to 160.|Use headings and alt text; research keywords.|Backlinks, social bookmarking and SMO bring visitors.|Speed and mobile friendliness matter; robots.txt excludes pages from crawling.
+An SEO audit checks a website's health and suggests improvements.|Free tools named in the book: SEOmator and SEOptimer.|The report covers on-page SEO, usability, performance, social links and security.
+switch compares a value with each case; break exits and default is optional.|for combines initialization, condition and iteration.|while repeats as long as its condition is true; do...while runs at least once.|break leaves a loop; continue skips to the next repetition.
+An object has properties and methods, accessed with the dot operator.|Objects are built-in (Math, Date) or user-defined; new creates one.|DOM is the interface for reading and changing a document.|window is the top object: alert(), confirm(), prompt(), open(), close(), setTimeout().
+Events are actions that happen on a web page.|Form and page events: onblur, onfocus, onchange, onselect, onsubmit, onreset, onload, onunload.|Keyboard and mouse: onkeypress, onkeydown, onkeyup, onclick, onmouseover, onmouseout, onmousemove.
+String: length, charAt(), indexOf(), substr(), trim(), toUpperCase().|Math: abs(), ceil(), floor(), pow(), sqrt(), random().|Date: getDate(), getDay(), getMonth() (0 to 11), getFullYear().|Number: isInteger(), parseInt(), parseFloat(). Array: push(), pop(), sort(), reverse().
+IoT is a network of physical devices with sensors, software and connectivity that exchange data.|Benefits: less human effort, time saving, better data and security.|Drawbacks: privacy risk and complexity.|Uses: smart lights, thermostats, locks, cameras and traffic signals.
+Cloud computing gives on-demand network access to shared computing resources.|Service models: IaaS (infrastructure), PaaS (development platform), SaaS (ready software).|Deployment: public, private and hybrid.|Benefits: cost saving, reliability and mobility.
+AI creates machines that work and react like humans.|Sub-fields: machine learning, neural networks, deep learning, cognitive computing, computer vision, natural language processing.|Benefits: fewer errors and faster decisions.|Drawbacks: high cost and unemployment.
+5G is the fifth generation of cellular networks, many times faster than 4G LTE.|Millimetre waves carry much data over short distances but are easily blocked.|The service area is divided into cells and supports up to a million devices per square km.|Uses: online games, automated vehicles, virtual classrooms.
+PHP (Hypertext Preprocessor) is an open-source server-side language that can be embedded in HTML.|It needs a PHP parser, a web server and a browser.|It is simple, interpreted, fast, loosely typed and platform independent.
+Write code between <?php and ?> and save it as .php in the server root (htdocs or /var/www/html).|echo displays output.|Variables start with $ and are case-sensitive; scopes are local, global and static.|Comments: //, # or /* */.
+strlen() length, str_word_count() word count, strrev() reverse.|strpos() finds text, str_replace() replaces it, substr() returns a part.|strtolower(), ucwords(), trim() and substr_count() are also built in.
+array() creates an array, which holds many values in one variable.|Indexed arrays start at 0; associative arrays use named keys; multidimensional arrays contain arrays.|count() gives the number of elements; foreach loops through them.
+A user-defined function starts with the word function.|Its name begins with a letter or underscore and is not case-sensitive.|It runs when called, can take arguments and can return a value.
+E-Commerce is buying and selling goods or services over the Internet.|Advantages: always open, wide reach, lower cost.|Disadvantages: security risk, delivery time, no personal touch.
+The trade cycle is the series of exchanges between customer and supplier.|Stages: pre-sales (search, negotiate), execution (order, delivery), settlement (invoice, payment), after-sales (service).|Forms include B2B, B2C, C2C and C2B.
+Common modes: credit card, debit card, net banking, mobile payment and e-wallet.|Never share your OTP or PIN.
+Online stores use websites, web servers, databases and server-side scripts.|EDI exchanges business documents, such as purchase orders and invoices, electronically in a standard format.
+E-Governance uses information technology to deliver government services.|It aims at accountable and transparent governance.|Types: G2C (citizens), G2B (business), G2G (government).
+Use HTTPS, encryption, digital signatures, firewalls and strong passwords.|A digital signature verifies the sender and detects changes.
+</script>
+<script>
+(()=>{const n=$('#theory').textContent.trim().split('\n');
+topics.forEach((t,i)=>{const d=make('details',{className:'more'},t);make('summary',{textContent:'Learn more'},d);
+const u=make('ul',{},d);n[i].split('|').forEach(x=>make('li',{textContent:x},u))})})();
+</script>
+<script type="text/plain" id="detail">
+Validation in the browser catches mistakes before data reaches the server. A pattern holds a regular expression.
+><form>
+>  Email: <input type="email" required>
+>  Phone: <input type="tel" pattern="[0-9]{10}">
+>  <input type="submit">
+></form>
+@@
+color opens a colour picker; date, month, week and time open pickers; number accepts min and max; url and email check the format.
+><input type="number" min="1" max="100">
+><input type="range" min="0" max="50">
+><input type="image" src="go.png" alt="Submit" width="80">
+@@
+Metadata means data about data. Search engines and browsers read it.
+><head>
+>  <meta charset="UTF-8">
+>  <meta name="description" content="Class 12 IT notes">
+>  <meta http-equiv="refresh" content="5">
+></head>
+@@
+One external file can change the look of a whole website. Inline style affects only one element.
+Properties: color, background-color, font-family, font-size, font-weight, text-align, padding, border, margin.
+display values: inline (in the line), block (full width), inline-block (in the line with width and height), none (removed).
+>h1 { color: navy; text-align: center; }
+><link rel="stylesheet" href="style.css">
+@@
+An id must be unique on a page; a class can be reused. A class name should not start with a number.
+>#title { color: red; }
+>.intro { color: blue; }
+>p.intro { text-align: center; }
+>h1, h2 { font-family: Arial; }
+@@
+The ol type attribute takes 1, a, A, i or I. reversed counts downward.
+><ol type="A" start="3"><li>PHP</li></ol>
+><ul style="list-style-type:square"><li>CSS</li></ul>
+><dl><dt>Web</dt><dd>Pages on the Internet</dd></dl>
+@@
+The browser plays the first source it supports. Text inside the tag shows if the tag is not supported. preload takes auto, metadata or none.
+><audio controls>
+>  <source src="a.mp3" type="audio/mpeg">
+></audio>
+><video width="320" controls poster="p.jpg">
+>  <source src="v.mp4" type="video/mp4">
+></video>
+@@
+This course covers client-side image maps. shape="default" covers the whole image and needs no coords. rect uses x1,y1,x2,y2; circle uses x,y,radius.
+><img src="map.jpg" usemap="#m" alt="Map">
+><map name="m">
+>  <area shape="rect" coords="0,0,90,60" href="a.html" alt="A">
+>  <area shape="circle" coords="150,80,40" href="b.html" alt="B">
+></map>
+@@
+Iframes are often used for advertisements, maps and videos. srcdoc gives the HTML directly. A link can open inside a named iframe.
+><iframe name="box" src="a.html" width="300" height="200"></iframe>
+><a href="b.html" target="box">Open B</a>
+@@
+Shared hosting puts many sites on one server and is economical. Free hosting is usually limited. Dedicated hosting gives a whole server to a large site.
+Buying your own server is the costliest way but gives the most control.
+A domain name is the address people type; DNS name servers point it to the host.
+@@
+Organic results are unpaid listings shown because they are relevant. Paid listings belong to search engine marketing.
+Crawling: bots visit pages. Indexing: page details are stored. Ranking: results are ordered for a search.
+@@
+On-page work is inside your website; off-page work builds its reputation elsewhere.
+Cloaking shows search engines different content from what users see. Such tricks can get a site penalised.
+@@
+Keywords are the words people search for; place them naturally in the title, headings and meta description.
+><title>Class 12 IT Notes</title>
+><meta name="description" content="Chapter-wise IT notes">
+><img src="lab.jpg" alt="Students in computer lab">
+@@
+Check: title and description, headings, amount of content, keyword use, broken links, backlinks, page speed, mobile view, HTTPS and robots.txt.
+Fix the most serious problems first, then run the audit again.
+@@
+Use switch for many fixed choices. Without break, execution continues into the next case.
+>switch (day) {
+>  case 1: alert("Monday"); break;
+>  default: alert("Other");
+>}
+>for (var i = 1; i <= 5; i++) { document.write(i); }
+@@
+JavaScript is object-based. innerHTML reads or changes the content of an element.
+>var car = { name: "Nano", start: function () { alert("Start"); } };
+>car.start();
+>var d = new Date();
+>document.getElementById("p1").innerHTML = "Hello";
+@@
+An event handler runs code when the event happens. onsubmit can stop a form by returning false.
+><input type="text" onchange="alert('Changed')">
+><button onclick="alert('Clicked')">Click</button>
+@@
+String positions start at 0. indexOf() returns -1 when nothing is found. Math needs no new keyword; Date is usually created with new.
+>var s = "Information";
+>s.length;          // 11
+>s.substr(0, 4);    // "Info"
+>Math.ceil(4.2);    // 5
+>new Date().getFullYear();
+@@
+IoT connects everyday objects that are not ordinary computers. Sensors collect data, a network carries it, software processes it and actuators act.
+Example: a smart thermostat senses temperature and switches cooling on or off from a phone.
+@@
+IaaS: you manage applications and data; examples are AWS EC2 and Azure VM. PaaS: you develop on a ready platform. SaaS: you just use the application, often by subscription, such as Dropbox.
+Public clouds are shared and low cost; private clouds give more security; hybrid clouds combine both.
+@@
+AI is related to robotics but is not the same. Machine learning finds patterns in data without being told what to look for. Neural networks imitate connected neurons.
+Daily examples: chatbots, Siri and Google Assistant.
+@@
+Higher frequencies give speed but are blocked by walls, trees and weather, so small cells are needed close together.
+Benefits include faster app and website loading, HD video and support for IoT devices.
+@@
+The server runs the PHP code and sends only HTML to the browser, so visitors cannot see the source. PHP works with many databases and servers such as Apache.
+Server-side scripts are used to collect form data, create dynamic pages and handle cookies.
+@@
+Start XAMPP or Apache, save the file in the server folder and open it through localhost. Each statement ends with a semicolon.
+><?php
+>  $name = "Asha";
+>  echo "Hello " . $name;
+>  var_dump($name);
+>?>
+@@
+The dot joins strings. Positions start at 0.
+>$s = "maha board";
+>echo strlen($s);      // 10
+>echo ucwords($s);     // Maha Board
+>echo strrev("PHP");   // PHP
+>echo str_replace("maha", "state", $s);
+@@
+sort() orders values; rsort() reverses the order; unset() removes an element.
+>$m = array("English" => 75, "IT" => 90);
+>foreach ($m as $sub => $mark) {
+>  echo "$sub: $mark<br>";
+>}
+@@
+Functions avoid repeating code. Form values are read with $_GET (visible in the URL) or $_POST (not shown in the URL).
+>function add($a, $b) { return $a + $b; }
+>echo add(2, 3);   // 5
+>echo $_POST["email"];
+@@
+Examples: online shopping, ticket booking, net banking. M-Commerce uses mobile phones; social commerce sells through social media.
+@@
+B2B is business to business, B2C business to consumer, C2C consumer to consumer (resale sites) and C2B consumer to business (freelancing).
+@@
+A card payment passes through a payment gateway that checks it with the bank. A debit card takes money from your account; a credit card is paid back later. UPI transfers money directly from a bank account.
+@@
+A shopping site needs a domain, hosting, product database, shopping cart, payment gateway and encryption. EDI reduces paper work, errors and delay.
+@@
+Examples: online certificates, tax filing and bill payment. Benefits: saves time and cost, available at any hour, less corruption. Challenges: digital literacy, Internet access and data security.
+@@
+Encryption turns data into secret code. HTTPS uses SSL/TLS. A firewall blocks unwanted traffic. Beware of phishing messages that ask for passwords or OTPs.
+</script>
+<script>
+(()=>{const d=$('#detail').textContent.trim().split('\n@@\n');
+document.querySelectorAll('.more').forEach((m,i)=>{make('h4',{textContent:'In detail'},m);let pre;
+d[i].split('\n').forEach(l=>{if(l[0]==='>'){pre=pre||make('pre',{textContent:''},m);pre.textContent+=l.slice(1)+'\n'}else{pre=null;make('p',{textContent:l},m)}})})})();
+</script>
+<script type="text/plain" id="solutions">
+Aim: build a small site with HTML5 structure and one CSS style. Save as index.html.
+><!DOCTYPE html>
+><html><head><meta charset="UTF-8"><title>My Site</title>
+><style>
+>  body{font-family:Arial;background:#f4f6ff}
+>  h1{color:navy;text-align:center}
+></style></head>
+><body>
+>  <h1>Welcome</h1>
+>  <p>This is my first HTML5 page.</p>
+>  <a href="about.html">About</a>
+></body></html>
+@@
+Aim: make a header, menu, content, side bar and footer layout.
+><style>
+>  #wrap{width:900px;margin:auto}
+>  header,footer{background:navy;color:#fff;text-align:center;padding:10px}
+>  #menu{background:#ddd;padding:8px}
+>  #main{float:left;width:650px}
+>  #side{float:right;width:240px;background:#eef}
+>  footer{clear:both}
+></style>
+><div id="wrap"><header>Title</header><div id="menu">Home | Contact</div>
+><div id="main">Content</div><div id="side">Links</div><footer>Footer</footer></div>
+@@
+Aim: link pages with one shared style.css. Put the same link tag in every page.
+>style.css:
+>body{background:#fff8e1;font-family:Verdana}
+>a{color:darkred}
+>index.html and page2.html (head):
+><link rel="stylesheet" href="style.css">
+>index.html (body):
+><a href="page2.html">Go to page 2</a>
+>page2.html (body):
+><a href="index.html">Back to home</a>
+@@
+Aim: use header, nav, section, article, aside and footer.
+><header><h1>College News</h1></header>
+><nav><a href="#a">News</a> | <a href="#b">Events</a></nav>
+><section id="a"><article><h2>Result</h2><p>HSC results are out.</p></article></section>
+><aside>Notice board</aside>
+><footer>Copyright 2026</footer>
+@@
+Aim: play an audio file with controls.
+><audio controls autoplay loop>
+>  <source src="song.mp3" type="audio/mpeg">
+>  <source src="song.ogg" type="audio/ogg">
+>  Your browser does not support audio.
+></audio>
+@@
+Aim: play a video with controls and a poster picture.
+><video width="480" height="270" controls poster="cover.jpg">
+>  <source src="movie.mp4" type="video/mp4">
+>  <source src="movie.webm" type="video/webm">
+>  Your browser does not support video.
+></video>
+@@
+Aim: make different parts of one image link to different pages.
+><img src="shapes.jpg" usemap="#shapes" alt="Shapes" width="400">
+><map name="shapes">
+>  <area shape="rect" coords="10,10,120,100" href="rect.html" alt="Rectangle">
+>  <area shape="circle" coords="200,60,50" href="circle.html" alt="Circle">
+>  <area shape="poly" coords="300,10,380,10,340,100" href="tri.html" alt="Triangle">
+></map>
+@@
+Aim: two buttons change the page colour.
+><button onclick="document.body.style.backgroundColor='yellow'">Yellow</button>
+><button onclick="document.bgColor='lightblue'">Blue</button>
+><button onclick="document.body.style.color='red'">Red text</button>
+@@
+Aim: stop a form from submitting when fields are wrong.
+><form onsubmit="return check()">
+>  Name: <input id="n"> Email: <input id="e">
+>  <input type="submit">
+></form>
+><script>
+>function check(){
+>  var n=document.getElementById("n").value, e=document.getElementById("e").value;
+>  if(n==""){alert("Enter name");return false;}
+>  if(e.indexOf("@")<1){alert("Invalid email");return false;}
+>  return true;
+>}
+>&lt;/script>
+@@
+Aim: count a, e, i, o, u in a string.
+><script>
+>var s=prompt("Enter a string").toLowerCase(), c=0;
+>for(var i=0;i<s.length;i++){
+>  if("aeiou".indexOf(s.charAt(i))!=-1) c++;
+>}
+>document.write("Vowels: "+c);
+>&lt;/script>
+@@
+Aim: compare a string with its reverse (for example madam).
+><script>
+>var s=prompt("Enter a word"), r="";
+>for(var i=s.length-1;i>=0;i--) r+=s.charAt(i);
+>document.write(s==r ? s+" is a palindrome" : s+" is not a palindrome");
+>&lt;/script>
+@@
+Aim: convert using F = C x 9/5 + 32 and C = (F - 32) x 5/9.
+><script>
+>var c=parseFloat(prompt("Celsius?"));
+>document.write(c+" C = "+(c*9/5+32)+" F<br>");
+>var f=parseFloat(prompt("Fahrenheit?"));
+>document.write(f+" F = "+((f-32)*5/9).toFixed(2)+" C");
+>&lt;/script>
+@@
+Aim: find the average of marks and decide the grade.
+><script>
+>var m=[parseInt(prompt("Marks 1")),parseInt(prompt("Marks 2")),parseInt(prompt("Marks 3"))];
+>var avg=(m[0]+m[1]+m[2])/3, g;
+>if(avg>=75) g="Distinction"; else if(avg>=60) g="First class";
+>else if(avg>=40) g="Pass"; else g="Fail";
+>document.write("Average: "+avg.toFixed(2)+", Grade: "+g);
+>&lt;/script>
+@@
+Aim: subtract two dates; one day = 24 x 60 x 60 x 1000 milliseconds.
+><script>
+>var d1=new Date(prompt("Date 1 (yyyy-mm-dd)"));
+>var d2=new Date(prompt("Date 2 (yyyy-mm-dd)"));
+>var days=Math.abs(d2-d1)/(1000*60*60*24);
+>document.write("Difference: "+Math.round(days)+" days");
+>&lt;/script>
+@@
+Aim: read age from a form and decide eligibility. Save as vote.php.
+><form method="post">Age: <input name="age"> <input type="submit"></form>
+><?php
+>if(isset($_POST["age"])){
+>  $age=$_POST["age"];
+>  if($age>=18) echo "Eligible to vote";
+>  else echo "Not eligible to vote";
+>}
+>?>
+@@
+Aim: read a string from a form and count its vowels.
+><form method="post">Text: <input name="t"> <input type="submit"></form>
+><?php
+>if(isset($_POST["t"])){
+>  $s=strtolower($_POST["t"]); $c=0;
+>  for($i=0;$i<strlen($s);$i++){
+>    if(strpos("aeiou",$s[$i])!==false) $c++;
+>  }
+>  echo "Vowels: $c";
+>}
+>?>
+@@
+Aim: create, add, change, print, sort and remove from an associative array.
+><?php
+>$s=array("Amit"=>80,"Neha"=>92);
+>$s["Ravi"]=75;               // add
+>$s["Amit"]=85;               // change
+>unset($s["Neha"]);           // remove
+>print_r($s);
+>ksort($s);                   // sort by key
+>echo count($s);
+>?>
+@@
+Aim: store marks in an indexed array and show them with total.
+><?php
+>$m=array(78,85,90,66,72);
+>for($i=0;$i<count($m);$i++){
+>  echo "Subject ".($i+1).": ".$m[$i]."<br>";
+>}
+>echo "Total: ".array_sum($m);
+>?>
+@@
+Aim: show subject names and marks with foreach.
+><?php
+>$m=array("English"=>70,"Maths"=>88,"IT"=>92);
+>foreach($m as $sub=>$mk){
+>  echo "$sub : $mk<br>";
+>}
+>?>
+@@
+Aim: bill by slabs (example: 100 units at Rs 3, next 100 at Rs 5, rest at Rs 7).
+><?php
+>$u=250;
+>if($u<=100) $b=$u*3;
+>else if($u<=200) $b=100*3+($u-100)*5;
+>else $b=100*3+100*5+($u-200)*7;
+>echo "Units: $u, Bill: Rs $b";
+>?>
+@@
+Aim: add a record to a PostgreSQL table. First create the table: CREATE TABLE student(rno int, name text);
+><?php
+>$c=pg_connect("host=localhost dbname=school user=postgres password=1234");
+>if(!$c){ die("Connection failed"); }
+>pg_query($c,"INSERT INTO student VALUES(1,'Asha')");
+>$r=pg_query($c,"SELECT * FROM student");
+>while($row=pg_fetch_assoc($r)){
+>  echo $row["rno"]." ".$row["name"]."<br>";
+>}
+>pg_close($c);
+>?>
+</script>
+<script>
+(()=>{const d=$('#solutions').textContent.trim().split('\n@@\n');let k=0;
+chapters.forEach((ch,i)=>{if(![0,2,4].includes(i))return;
+ch.querySelectorAll('.prac').forEach(row=>{const det=document.createElement('details');det.className='sol';
+make('summary',{textContent:'Show solution'},det);let pre;
+d[k++].replace(/&lt;\//g,'</').split('\n').forEach(l=>{if(l[0]==='>'){pre=pre||make('pre',{textContent:''},det);pre.textContent+=l.slice(1)+'\n'}else{pre=null;make('p',{textContent:l},det)}});
+row.after(det)})})})();
+</script>
+<script type="text/plain" id="descs">
+New HTML5 form controls and attributes, and how they validate user input without extra code.
+All the new HTML5 input types, such as date, email, number, range and color, with their attributes.
+How the meta tag gives the browser and search engines information about a page.
+Syntax of CSS, its three types (inline, internal, external) and common text, box and positioning properties.
+Element, id, class, universal and group selectors, and how to choose the right one to style elements.
+Ordered, unordered, description and nested lists, with their types and attributes.
+Playing sound and video on a page with the audio and video tags, supported formats and attributes.
+Making parts of one image clickable using the map and area tags with rectangle, circle and polygon shapes.
+Embedding one web page inside another with the iframe tag, and its attributes.
+What web hosting is, the types of hosting, domain names and the steps to publish a website.
+What SEO is, why it matters and how search engines crawl, index and rank pages.
+Types of SEO (on-page and off-page) and techniques, separating approved white hat from banned black hat.
+Practical steps to optimise a site: titles, meta tags, keywords, links, speed and mobile friendliness.
+How to audit a website with SEO tools and read the report to find and fix problems.
+Decision and loop statements: switch, for, while, do-while, break and continue.
+Objects, properties and methods, the DOM, and the window object with its dialog boxes and timers.
+Events and event handlers for forms, mouse and keyboard, used to make pages interactive.
+Ready-made String, Math, Date, Number and Array objects and their commonly used methods.
+Internet of Things: connected devices, how they work, benefits, drawbacks and everyday uses.
+Cloud computing: service models (IaaS, PaaS, SaaS), deployment models and benefits.
+Artificial Intelligence and its branches, such as machine learning and neural networks, with uses and limits.
+5G technology: how it works, how it differs from 4G, and where it is used.
+What PHP is, how server-side scripting works, its features and the software needed to run it.
+Writing and running your first PHP program: tags, echo, variables, scope and comments.
+Creating and handling text in PHP using built-in string functions.
+Indexed, associative and multidimensional arrays, and the functions and loops that work on them.
+Writing your own functions, passing arguments, returning values and reading form data.
+What E-Commerce is, its advantages and disadvantages, and how it has changed buying and selling.
+The stages of the trade cycle, from search and order to payment and after-sales service, and business models such as B2B and B2C.
+Online payment methods such as cards, net banking, UPI and wallets, and how payments are made safely.
+The technology behind an online store, including web servers, databases, payment gateways and EDI.
+E-Governance: delivering government services online to citizens, businesses and departments.
+Security in online transactions through encryption, HTTPS, digital signatures and safe habits.
+</script>
+<script>
+(()=>{const d=$('#descs').textContent.trim().split('\n');
+topics.forEach((t,i)=>{const p=make('p',{className:'desc',textContent:d[i]});const m=t.querySelector('.more');m?t.insertBefore(p,m):t.append(p)})})();
+</script>
+<script type="text/plain" id="notes2">
+#Exam points
+- HTML5 forms reduce the need for JavaScript validation, but server-side checking is still needed for security.
+- required stops an empty submit; readonly shows a value that cannot be edited; disabled also stops it being sent.
+- autocomplete="off" stops the browser from suggesting old entries.
+- placeholder is a hint inside the field; label names it and improves accessibility.
+- Q: Name four attributes used for validation. Ans: required, pattern, min, max.
+@@
+#Exam points
+- Date and time types show a calendar or clock in supported browsers; older browsers fall back to plain text.
+- datetime-local has no time zone; month gives year and month; week gives year and week number.
+- search looks like text but may show a clear button; tel does not check format, so add a pattern.
+- file with multiple accepts many files; accept="image/*" limits file types.
+- Q: Difference between id and class? Ans: id is unique in a page; class can be used by many elements.
+@@
+#Exam points
+- Meta tags go only inside <head> and have no closing tag.
+- viewport meta makes a page fit phone screens: <meta name="viewport" content="width=device-width, initial-scale=1">
+- keywords meta is now ignored by most search engines; description may appear under the link in results.
+- author names the page creator; copyright states ownership.
+- http-equiv="refresh" content="5;url=next.html" moves to another page after 5 seconds.
+@@
+#Exam points
+- Selector priority: inline style beats id, id beats class, class beats element; the later rule wins when equal.
+- Internal CSS suits one page; external CSS suits a whole site and is cached by the browser.
+- Box model, from inside out: content, padding, border, margin.
+- position: static (normal), relative (shifted from its own place), absolute (to nearest positioned parent), fixed (to the screen).
+- Advantages of CSS: separates design from content, saves time, makes pages load faster, easy maintenance.
+>p { margin: 10px; padding: 5px; border: 1px solid gray; }
+@@
+#Exam points
+- Descendant selector: div p picks every p inside a div. Child selector: div > p picks only direct children.
+- Pseudo-classes style a state: a:hover, a:visited, input:focus.
+- Attribute selector: input[type="text"] picks only text boxes.
+- Use classes for repeated styles and ids for unique items such as #header.
+>a:hover { color: red; text-decoration: underline; }
+>input[type="text"] { border: 1px solid blue; }
+@@
+#Exam points
+- Ordered list: items in sequence (steps). Unordered list: items with no order. Description list: terms and meanings.
+- <li> is the list item inside ol and ul.
+- list-style-type: lower-roman, upper-alpha, decimal, circle, square, none.
+- list-style-image uses your own bullet picture.
+- Nested list: put a new ul or ol inside an li, not outside it.
+@@
+#Exam points
+- Advantages of HTML5 media: no plug-in, works on phones, simple tags.
+- Browser support: mp3 in all major browsers; ogg in Firefox and Chrome; mp4 and webm in most browsers.
+- controls shows play, pause and volume; autoplay starts automatically and many browsers block it unless muted.
+- muted starts without sound; loop repeats.
+- poster is the picture shown before the video plays.
+@@
+#Exam points
+- Image map: one image with several links. Client-side maps are processed by the browser, so they are fast.
+- Steps: add the image, give usemap="#name", create <map name="name">, add one <area> for each hotspot.
+- The name in usemap and map must match, and # is used only in usemap.
+- coords are in pixels from the top-left corner of the image.
+- alt text in area is needed for accessibility.
+@@
+#Exam points
+- Iframe stands for inline frame.
+- A link opens in the iframe when its target matches the iframe's name.
+- frameborder and scrolling attributes are old; use CSS: border: none.
+- sandbox restricts what embedded content can do and improves security.
+- Advantages: reuses content, shows maps and videos; disadvantage: slower loading and weaker SEO.
+@@
+#Exam points
+- Hosting steps: choose a plan, register a domain, create the site, upload files with FTP or the control panel, test the site.
+- Domain parts: www.example.com has subdomain www, name example and extension .com.
+- FTP (File Transfer Protocol) moves files from your computer to the server.
+- Shared hosting: cheap but slow when neighbours use many resources. Dedicated: fast, secure and costly.
+- Uptime is the percentage of time a server is working; a good host gives about 99.9%.
+@@
+#Exam points
+- Definition: SEO is the process of increasing the quality and quantity of unpaid traffic from search engines.
+- Importance: more visitors, trust, brand awareness and lower advertising cost.
+- Parts of a search engine: crawler (spider), index (database) and ranking algorithm.
+- A search engine result page is called SERP.
+- Q: Full form of SEM? Ans: Search Engine Marketing.
+@@
+#Exam points
+- On-page techniques: title tag, URL structure, headings, content, images with alt text, internal links.
+- Off-page techniques: backlinks, social media, blog commenting, guest posting, directory submission.
+- White hat is ethical and gives lasting results. Black hat is a rule-breaking shortcut; the site may be banned.
+- Gray hat sits between them and carries some risk.
+- Keyword stuffing means repeating words unnaturally to cheat ranking.
+@@
+#Exam points
+- A sitemap (sitemap.xml) lists the pages so crawlers find them; robots.txt tells crawlers what not to visit.
+- Keep URLs short and readable: example.com/it-notes beats example.com/p?id=7.
+- Compress images and use caching to improve page speed.
+- A responsive design is rewarded because most searches are made on phones.
+- Backlinks from trusted websites count more than many weak ones.
+@@
+#Exam points
+- Steps of an audit: enter the site address, run the scan, read the score, check errors and warnings, fix and re-scan.
+- Issues often found: missing title, duplicate content, broken links, large images, no HTTPS.
+- Audit helps to compare your site with competitors.
+- Types: technical audit (speed, code), content audit (quality), link audit (backlinks).
+- Q: Name an SEO audit tool. Ans: SEOptimer or SEOmator.
+@@
+#Exam points
+- Selection statements: if, if-else, else-if ladder and switch. Loops: for, while, do-while.
+- Entry-controlled loops (for, while) test the condition first; do-while is exit-controlled.
+- An infinite loop never ends because its condition stays true.
+- Always put the variable change inside the loop.
+>var i = 1;
+>do { document.write(i + " "); i++; } while (i <= 3);
+@@
+#Exam points
+- Date, Math and String are built-in; objects you make yourself are user-defined.
+- this refers to the current object.
+- DOM tree: window, then document, then html, head and body, then elements.
+- Access elements with getElementById(), getElementsByTagName() and getElementsByClassName().
+- window methods: alert() shows a message, confirm() asks OK or Cancel, prompt() asks for input.
+>var s = setTimeout(function(){ alert("Hi"); }, 2000);
+@@
+#Exam points
+- An event is a user or browser action; a handler is the code that responds.
+- Handlers can be written in the tag (onclick="...") or in a script with addEventListener().
+- onmouseover and onmouseout are used for hover effects; onfocus and onblur for form fields.
+- onload runs when the page finishes loading.
+- Q: Difference between onkeydown and onkeyup? Ans: down fires when a key is pressed, up when it is released.
+>document.getElementById("b").addEventListener("click", function(){ alert("Hi"); });
+@@
+#Exam points
+- String: toLowerCase(), concat(), slice(), split(), replace(), search().
+- Math: round() nearest integer, min(), max(), PI, random() gives 0 up to but below 1.
+- Date: getHours(), getMinutes(), getSeconds(), getTime() in milliseconds since 1 Jan 1970.
+- Array: length, join(), concat(), indexOf(), shift() and unshift() work at the start.
+>Math.floor(Math.random() * 6) + 1;   // dice number
+>"a,b,c".split(",");                  // ["a","b","c"]
+@@
+#Exam points
+- Parts of an IoT system: sensors, connectivity, data processing and user interface.
+- Communication technologies: Wi-Fi, Bluetooth, RFID, Zigbee and mobile networks.
+- Applications: smart homes, wearables, healthcare monitoring, smart farming, smart cities, industry.
+- Problems: security attacks, data privacy, compatibility between brands, dependence on the Internet.
+- Q: Name two IoT devices. Ans: smart watch, smart bulb.
+@@
+#Exam points
+- Characteristics: on-demand self-service, broad network access, resource pooling, rapid elasticity and measured service.
+- Examples: IaaS (Amazon EC2), PaaS (Google App Engine), SaaS (Gmail, Google Docs).
+- Public cloud is owned by a provider; private cloud serves a single organisation; hybrid mixes both.
+- Disadvantages: needs the Internet, security and privacy concerns, depends on the provider.
+- Pay-as-you-use means you pay only for what you consume.
+@@
+#Exam points
+- Types of AI: narrow AI does one task (voice assistant); general AI would match a human (not yet real).
+- Machine learning learns from data; deep learning uses many-layered neural networks.
+- Natural language processing lets computers understand human language; computer vision lets them understand images.
+- Applications: healthcare, banking fraud detection, self-driving cars, education, agriculture.
+- Ethical issues: bias in data, privacy, job loss and misuse.
+@@
+#Exam points
+- Generations: 1G voice analog, 2G digital voice and SMS, 3G mobile data, 4G fast broadband, 5G very high speed with low latency.
+- Latency is the delay in sending data; 5G aims for about 1 millisecond.
+- Technologies: millimetre waves, small cells, massive MIMO and beamforming.
+- Benefits: faster downloads, real-time remote surgery and driverless cars.
+- Limits: short range, costly towers and device support.
+@@
+#Exam points
+- PHP was created by Rasmus Lerdorf in 1994; files end in .php.
+- Server-side runs on the server and hides the code; client-side runs in the browser (JavaScript).
+- A web server such as Apache processes the PHP code, and the browser receives only HTML.
+- XAMPP bundles Apache, MySQL, PHP and Perl.
+- Q: Why is PHP popular? Ans: free, easy to learn, works with many databases and runs on many platforms.
+@@
+#Exam points
+- Variable rules: begins with $, then a letter or underscore, no spaces.
+- Data types: string, integer, float, boolean, array, object, NULL.
+- echo and print show output; echo is slightly faster and can print several values.
+- Variable scope: local (inside a function), global (outside), static (keeps its value between calls).
+- Constants are made with define() and have no $.
+>define("PI", 3.14);
+>echo PI;
+@@
+#Exam points
+- Strings can use single or double quotes; double quotes read variables inside the string.
+- Concatenation uses the dot (.) operator, not plus.
+- strcmp() compares two strings and returns 0 when equal.
+- ucfirst() capitalises the first letter, lcfirst() makes it small, strtoupper() makes all capital.
+- nl2br() turns new lines into <br>.
+>$n = "Asha";
+>echo "Hi $n";    // Hi Asha
+>echo 'Hi $n';    // Hi $n
+@@
+#Exam points
+- Indexed array: numbers as keys. Associative array: names as keys. Multidimensional array: array of arrays.
+- Functions: array_push(), array_pop(), array_merge(), array_reverse(), in_array(), array_keys(), array_values().
+- print_r() and var_dump() show the whole array for debugging.
+- Q: Difference between for and foreach? Ans: foreach reads each element without needing an index.
+>$a = array(3, 1, 2);
+>sort($a);
+>print_r($a);    // 1, 2, 3
+@@
+#Exam points
+- A function has a name, parameters, a body and an optional return value.
+- Pass by value copies the argument; pass by reference (&$x) changes the original.
+- Default argument: function hi($n = "Guest").
+- GET adds data to the URL, is limited in size and not safe for passwords; POST hides it and sends more data.
+- include and require add another file; require stops the program if the file is missing.
+>function hi($n = "Guest") { echo "Hello $n"; }
+>hi();       // Hello Guest
+@@
+#Exam points
+- Definition: E-Commerce is doing business using electronic means, mainly the Internet.
+- Advantages for customers: choice, comparison, discounts, convenience; for business: lower cost, global market, 24x7 sale.
+- Disadvantages: fraud, no touch and feel, delivery delay, the need for Internet access.
+- Examples: Amazon, Flipkart, IRCTC, BookMyShow.
+- Q: Full form of EDI? Ans: Electronic Data Interchange.
+@@
+#Exam points
+- Pre-sale: search, enquiry and quotation. Execution: order, packing, delivery. Settlement: payment. After-sale: complaints, returns and support.
+- B2B example: manufacturer selling to a wholesaler. B2C: online shop selling to a person. C2C: OLX. C2B: freelancers selling a service to a company.
+- Other models: B2G (business to government) and G2C.
+- Supply chain: movement of goods from supplier to the customer.
+- Order tracking and customer care build customer trust.
+@@
+#Exam points
+- A payment gateway securely passes card details between the customer, the website and the bank.
+- Steps of a card payment: choose the item, enter card details, gateway checks, bank approves, an OTP is confirmed, receipt is issued.
+- Net banking uses the bank's own login; UPI needs a UPI ID or QR code and a PIN.
+- Digital wallets such as Paytm and PhonePe store money for quick payment.
+- Safety: use trusted sites, look for the padlock and https, never share OTP, CVV or PIN.
+@@
+#Exam points
+- Front end is what the customer sees; back end holds the database, orders and payments.
+- Web server, application server and database server may be separate machines.
+- Shopping cart keeps selected items until checkout.
+- EDI advantages: speed, accuracy, saves cost and paper. EDI documents: purchase order, invoice, shipping notice.
+- Q: Name some e-commerce software. Ans: Shopify, WooCommerce, Magento.
+@@
+#Exam points
+- E-Governance means using ICT to improve the working of government and its services to people.
+- Models: G2C (services for citizens), G2B (government and business), G2G (between departments), G2E (government and employees).
+- Examples: Aadhaar, DigiLocker, MahaOnline, e-filing of income tax, passport seva, IRCTC booking.
+- Benefits: transparency, speed, lower cost, less paperwork, wider reach.
+- Barriers: lack of infrastructure, low awareness, language problems and cyber security.
+@@
+#Exam points
+- Threats: hacking, phishing, malware, identity theft and card fraud.
+- Cryptography: plaintext becomes ciphertext (encryption) and back again (decryption).
+- Digital certificates from a certifying authority prove that a website or person is genuine.
+- SSL/TLS creates a secure channel; the browser shows a padlock and https.
+- Good habits: strong passwords, two-step verification, updated antivirus, no public Wi-Fi for banking.
+</script>
+<script>
+(()=>{const d=$('#notes2').textContent.trim().split('\n@@\n');
+document.querySelectorAll('.more').forEach((m,i)=>{let pre,ul;
+d[i].replace(/&lt;\//g,'</').split('\n').forEach(l=>{
+if(l[0]==='#'){pre=ul=null;make('h4',{textContent:l.slice(1)},m)}
+else if(l[0]==='>'){ul=null;pre=pre||make('pre',{textContent:''},m);pre.textContent+=l.slice(1)+'\n'}
+else if(l[0]==='-'){pre=null;ul=ul||make('ul',{},m);make('li',{textContent:l.slice(2)},ul)}
+else{pre=ul=null;make('p',{textContent:l},m)}})})})();
+</script>
+<script type="text/plain" id="iq">
+1|1|Name four HTML5 form validation attributes.
+1|2|Write two differences between id and class selectors.
+1|3|Explain the three types of CSS with one example each.
+1|4|Describe how to create an image map with all three shapes.
+2|1|What is SEO? What does SEM stand for?
+2|3|Differentiate between white hat and black hat techniques.
+2|4|Explain on-page and off-page SEO with techniques.
+3|2|List any four events and when they occur.
+3|3|Explain any three methods each of the String and Math objects.
+3|4|Explain the loops of JavaScript with syntax and example.
+4|1|Define IoT and cloud computing.
+4|3|Explain the IaaS, PaaS and SaaS service models.
+4|4|Describe AI with its benefits and drawbacks.
+5|2|Write the rules for naming a PHP variable.
+5|3|Explain the types of arrays in PHP with examples.
+5|4|Explain user-defined functions in PHP, with arguments and return value.
+6|1|What is E-Commerce? State two advantages.
+6|3|Explain the stages of the trade cycle.
+6|4|Describe the online payment methods and how to keep payments safe.
+6|2|Differentiate between G2C and G2B.
+1|2|Write the syntax of the HTML5 audio tag.
+1|2|What is the use of the meta tag?
+1|2|What is the use of the iframe tag?
+1|2|Write any two attributes of the video tag.
+1|2|Differentiate between ordered and unordered lists.
+1|2|What is the use of the placeholder attribute?
+2|2|What is a search engine? Give two examples.
+2|2|What is a backlink?
+2|2|State any two advantages of SEO.
+2|2|What is keyword stuffing?
+2|2|What is the use of robots.txt?
+2|2|What is an SEO audit?
+3|2|Write the syntax of the switch statement.
+3|2|Differentiate between while and do-while loops.
+3|2|What is the use of the break statement?
+3|2|Name any two methods of the Date object.
+3|2|What is the DOM?
+3|2|Write the use of the prompt() method.
+4|2|What is IoT? Give two examples.
+4|2|Name the three cloud service models.
+4|2|Write any two benefits of 5G.
+4|2|What is machine learning?
+4|2|Write any two disadvantages of AI.
+4|2|What is a public cloud?
+5|2|What is PHP? Write any two features.
+5|2|Write the syntax of a PHP block.
+5|2|What is an associative array?
+5|2|Write the use of the count() function.
+5|2|Differentiate between GET and POST.
+5|2|Differentiate between echo and print.
+6|2|Define E-Commerce.
+6|2|Name any two online payment methods.
+6|2|What is EDI?
+6|2|Write any two advantages of E-Governance.
+6|2|What is a digital signature?
+6|2|What is a payment gateway?
+</script>
+<script>
+(()=>{
+const rows=id=>$(id).textContent.trim().split('\n').map(l=>l.split('|'));
+const IQ=rows('#iq');
+const N=['Advanced Web Designing','Search Engine Optimization','Advanced JavaScript','Emerging Trends in IT','Server-Side Scripting (PHP)','E-Commerce and E-Governance'];
+const imp=make('section',{className:'panel',id:'imp'});
+$('#questions').after(imp);
+// ---- Important questions ----
+make('h2',{textContent:'⭐ Important questions'},imp);
+make('p',{className:'info',textContent:'Likely questions written for practice, grouped by chapter with marks. They are not copies of past papers. Find the answers in each topic’s Learn more panel.'},imp);
+N.forEach((n,c)=>{const d=make('details',{},imp);make('summary',{textContent:'Chapter '+(c+1)+': '+n},d);const u=make('ol',{},d);
+IQ.filter(r=>+r[0]===c+1).sort((a,b)=>a[1]-b[1]).forEach(r=>make('li',{textContent:'['+r[1]+' mark'+(r[1]>1?'s':'')+'] '+r[2]},u))});
+})();
+</script>
+<script type="text/plain" id="outs">
+A page with a centred navy heading "Welcome", the line "This is my first HTML5 page." and an About link, on a light background.
+A page with a navy header, a grey menu bar, a 650px content area on the left, a side bar on the right and a navy footer below both.
+index.html shows a link to page 2 and page2.html shows a link back. Both pages take the same background colour and font from style.css.
+A heading "College News", a News | Events menu, a Result article, a Notice board and the footer "Copyright 2026".
+A player bar with play, pause and volume controls. The song starts by itself and repeats when it ends.
+A 480 x 270 video with the poster picture shown first and play, pause and volume controls.
+Clicking the rectangle opens rect.html, the circle opens circle.html and the triangle opens tri.html.
+The Yellow button turns the page background yellow, Blue turns it light blue and Red text turns the text red.
+Empty name shows the alert "Enter name". An email without @ shows "Invalid email". Correct entries submit the form.
+Input: Information. Output: Vowels: 5
+Input: madam. Output: madam is a palindrome. Input: india. Output: india is not a palindrome.
+Input: 37 Celsius. Output: 37 C = 98.6 F. Input: 98.6 Fahrenheit. Output: 98.6 F = 37.00 C.
+Input: marks 78, 85 and 90. Output: Average: 84.33, Grade: Distinction
+Input: 2026-01-01 and 2026-03-01. Output: Difference: 59 days
+Input: age 20. Output: Eligible to vote. Input: age 16. Output: Not eligible to vote.
+Input: Education. Output: Vowels: 5
+Output: Array ( [Amit] => 85 [Ravi] => 75 ) 2
+Output: Subject 1: 78, Subject 2: 85, Subject 3: 90, Subject 4: 66, Subject 5: 72 (each on a new line), then Total: 391
+Output: English : 70, Maths : 88, IT : 92 (each on a new line).
+Output: Units: 250, Bill: Rs 1150
+Output: 1 Asha (each run adds one more row, so change the roll number and name when you run it again).
+</script>
+<script>
+(()=>{const o=$('#outs').textContent.trim().split('\n'),run=new Set([0,1,3,7,8,9,10,11,12,13]);
+document.querySelectorAll('.sol').forEach((d,i)=>{
+make('h4',{textContent:'Output'},d);make('p',{className:'out',textContent:o[i]},d);
+if(!run.has(i))return;
+const code=d.querySelector('pre').textContent;let f;
+make('button',{type:'button',className:'btn primary',textContent:'▶ Run code',onclick:()=>{
+if(!f){f=make('iframe',{title:'Live output'},d);f.setAttribute('sandbox','allow-scripts allow-modals')}f.srcdoc=code}},d)})})();
+</script>
+<script>
+(()=>{
+const php='https://www.w3schools.com/php/phptryit.asp?filename=tryphp_intro';
+const pen=(code,title)=>{let js='',html=code;const m=code.match(/<script>([\s\S]*?)<\/script>/);
+if(m){js=m[1].trim();html=code.replace(m[0],'').trim()}
+const f=make('form',{method:'POST',action:'https://codepen.io/pen/define',target:'_blank'},document.body);
+make('input',{type:'hidden',name:'data',value:JSON.stringify({title,html,js,editors:js?'1010':'1000'})},f);f.submit();f.remove()};
+document.querySelectorAll('.sol').forEach((d,i)=>{
+const code=d.querySelector('pre').textContent,n=i%7+1,w=d.closest('.chapter').querySelector('.ch-title').textContent;
+const cp=make('button',{type:'button',className:'btn',textContent:'📋 Copy code'},d);
+cp.onclick=async()=>{try{await navigator.clipboard.writeText(code);cp.textContent='✅ Copied'}catch(e){cp.textContent='Select the code and copy it'}setTimeout(()=>cp.textContent='📋 Copy code',2000)};
+const note=i===2?'This practical uses 3 files. Create style.css, index.html and page2.html in one folder and open index.html.':
+i>=14?'Run this program on XAMPP (localhost). The database program also needs PostgreSQL.':
+[4,5,6].includes(i)?'Replace the file names (song.mp3, movie.mp4, shapes.jpg) with files from your own folder or the web.':'';
+if(note)make('p',{className:'ed',textContent:note},d)})})();
+</script>
+<script>
+(()=>{document.querySelectorAll('details.sol').forEach((d,i)=>{
+const lang=i<7?'HTML':i<14?'JavaScript':'PHP';
+const old=[...d.querySelectorAll('.btn')].find(b=>b.textContent.startsWith('🌐'));
+d.querySelector('summary').remove();
+const w=make('div',{className:'sol'}),row=make('div',{className:'solrow'},w),body=make('div',{hidden:true},w);
+body.append(...d.childNodes);
+const sh=make('button',{type:'button',className:'btn soft',textContent:'Show solution','aria-expanded':'false',onclick:()=>{body.hidden=!body.hidden;sh.textContent=body.hidden?'Show solution':'Hide solution';sh.setAttribute('aria-expanded',String(!body.hidden))}},row);
+if(old)old.remove();
+d.replaceWith(w)})})();
+</script>
+<script type="text/plain" id="pd">
+College or profile home page styled with internal CSS and a linked second page
+Tourist-style page layout with a header, menu, content area, side bar and footer
+Two pages linked together and styled by one shared style.css file
+News page built with the header, nav, section, article, aside and footer tags
+Web page with an audio player made with the audio and source tags
+Web page with a video player and poster picture made with the video tag
+One image with rectangle, circle and polygon hotspots that link to pages
+Two buttons that change the page background and text colour
+Form that checks the name and email before it is submitted
+Program that counts the vowels in a string typed by the user
+Program that checks whether a word reads the same backwards
+Converts Celsius to Fahrenheit and Fahrenheit to Celsius
+Calculates the average of three marks and shows the grade
+Finds the number of days between two dates
+Form that checks the age and tells whether the person can vote
+Form that counts the vowels in the submitted text
+Adds, changes, removes and sorts items of an associative array
+Stores marks in an array and shows each mark with the total
+Shows subjects and marks with the foreach loop
+Calculates an electricity bill using unit slabs
+Inserts a roll number and name into a PostgreSQL table and shows the records
+</script>
+<script>
+(()=>{const d=$('#pd').textContent.trim().split('\n');
+const svg='<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-2px;margin-left:6px"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg>';
+document.querySelectorAll('.sol').forEach((w,i)=>{
+const lab=w.previousElementSibling;if(lab)lab.after(make('p',{className:'pdesc',textContent:d[i]}));
+const [name,url]=i===2?['CodePen','https://codepen.io/pen/']:i>=14?['PHP editor','https://onecompiler.com/php']:['HTML editor','https://onecompiler.com/html'];
+const a=make('a',{className:'btn',href:url,target:'_blank',rel:'noopener'},w.querySelector('.solrow'));
+a.append('Open '+name);a.insertAdjacentHTML('beforeend',svg)})})();
+</script>
+<script>
+(()=>{document.querySelectorAll('.sol').forEach(w=>{
+const row=w.querySelector('.solrow'),body=row.nextElementSibling,a=row.querySelector('a.btn'),old=row.querySelector('button.soft');
+if(!a)return;old&&old.remove();
+const open=a.innerHTML.replace(/^Open /,'Show solution with '),shut='Hide solution';
+a.innerHTML=open;a.classList.add('soft');a.setAttribute('aria-expanded','false');
+a.addEventListener('click',e=>{if(!body.hidden){e.preventDefault();body.hidden=true;a.textContent=shut;a.innerHTML=open;a.setAttribute('aria-expanded','false');return}
+body.hidden=false;a.innerHTML=shut;a.setAttribute('aria-expanded','true')})})})();
+</script>
+<script type="application/json" id="pyqdata">[{"n": 9, "s1": [{"q": "<input type=\"_______\"> defines a field for entering a URL.", "a": "URL"}, {"q": "________ attribute specifies extra information about clickable area.", "a": "alt"}, {"q": "SEO ______ are the important words and phrases related to the developed website content.", "a": "Keywords"}, {"q": "_______ SEO is concerned with website-website relationship.", "a": "Off-page"}, {"q": "_________ method of date object returns the hour.", "a": "getHours()"}, {"q": "___________ is a JavaScript based framework for building interactive user interface.", "a": "Vue JS"}, {"q": "Artificial Intelligence helps to ________ human errors.", "a": "reduce"}, {"q": "In ________ all the services and supporting infrastructure are shared across multiple users.", "a": "public cloud"}, {"q": "An ________ stores multiple values in single variable.", "a": "array"}, {"q": "The ______ consists of many services exchange between business sectors and government.", "a": "G2B"}], "s2": [{"q": "<input type=\"URL\"> defines a field for entering a URL.", "a": "TRUE"}, {"q": "SEO stands for Search Engine Optical", "a": "FALSE"}, {"q": "Events are the actions done by the user or an application that occurs on the web page.", "a": "TRUE"}, {"q": "alert() method of window object displays the alert box containing message with ok button.", "a": "TRUE"}, {"q": "In Private cloud all the services and supporting infrastructure is shared among across the multiple users.", "a": "FALSE"}, {"q": "You need to pay for use of PHP.", "a": "FALSE"}, {"q": "For each loop works only on arrays.", "a": "TRUE"}, {"q": "substr_count() function counts the number of times a substring occurs in a string.", "a": "TRUE"}, {"q": "Decryption converts Cipher text into plain text.", "a": "TRUE"}, {"q": "Execution phase consists of two steps like search and negotiate.", "a": "FALSE"}], "s3": [{"q": "________ frames are often used in online advertising.", "o": [["a", "Inline"], ["b", "Internal"], ["c", "External"], ["d", "Embedded"]], "a": "a", "at": "Inline"}, {"q": "__________ CSS is used to apply CSS as an single line of element.", "o": [["a", "Internal"], ["b", "External"], ["c", "Embedded"], ["d", "Inline"]], "a": "d", "at": "Inline"}, {"q": "Title contents should be up to ____ characters.", "o": [["a", "60"], ["b", "65"], ["c", "50"], ["d", "70"]], "a": "a", "at": "60"}, {"q": "SEO stands for ___________", "o": [["a", "Search Engine Optimizing"], ["b", "Search Engine Option"], ["c", "Search Engine Organizing"], ["d", "Search Engine Optimization"]], "a": "d", "at": "Search Engine Optimization"}, {"q": "JavaScript has a built-in multiway decision statement known as ______", "o": [["a", "Condition"], ["b", "Switch"], ["c", "Break"], ["d", "Continue"]], "a": "b", "at": "Switch"}, {"q": "_______ object is used to store or manipulate text.", "o": [["a", "Math"], ["b", "Date"], ["c", "Number"], ["d", "String"]], "a": "d", "at": "String"}, {"q": "Chatbot are example of _____________", "o": [["a", "Digital Assistance"], ["b", "Neural network"], ["c", "Fifth Generation"], ["d", "5G"]], "a": "a", "at": "Digital Assistance"}, {"q": "PHP stores all ______ variables in an array called $GLOBAL[index].", "o": [["a", "local"], ["b", "global"], ["c", "static"], ["d", "within"]], "a": "b", "at": "global"}, {"q": "_________ is a symbol or name that stands for a value.", "o": [["a", "Method"], ["b", "condition"], ["c", "variable"], ["d", "value"]], "a": "c", "at": "variable"}, {"q": "_________ is a type of electronic card which is used for transactions made online through a computer or a smartphone.", "o": [["a", "E-Wallets"], ["b", "E-book"], ["c", "E-Pocket"], ["d", "E-Draw"]], "a": "a", "at": "E-Wallets"}], "s4": [{"q": "Following are the values of type attribute are <ol> tag ________", "o": [["a", "i"], ["b", "1"], ["c", "5"], ["d", "z"], ["e", "T"]], "a": "a b", "at": "i, 1"}, {"q": "Default range of range control is _______ to _______", "o": [["a", "0"], ["b", "100"], ["c", "120"], ["d", "200"], ["e", "10"]], "a": "a b", "at": "0, 100"}, {"q": "Examples of nested list are _______", "o": [["a", "double list"], ["c", "multi level list"], ["b", "single level list"], ["e", "order level list"], ["d", "grouping list"]], "a": "b c", "at": "single level list, multi level list"}, {"q": "The page content optimization can be done by using keywords in _________ and ______", "o": [["a", "<font>"], ["c", "<hr>"], ["d", "<meta>"], ["b", "<title>"], ["e", "<input>"]], "a": "b d", "at": "<title>, <meta>"}, {"q": "Following are the properties of Array object in JavaScript __________", "o": [["a", "index"], ["b", "isFixed"], ["c", "concat"], ["d", "length"], ["e", "lastindex"]], "a": "a d", "at": "index, length"}, {"q": "Following properties of Number Obj4ect returns the largest minimum and maximum value ______", "o": [["a", "MIN_VALUE"], ["b", "MAX_VALUE"], ["c", "LOW_VALUE"], ["d", "toUpperCase()"], ["e", "sqrt()"]], "a": "a b", "at": "MIN_VALUE, MAX_VALUE"}, {"q": "Example of SaaS are ______", "o": [["a", "GitHub"], ["b", "GCE"], ["c", "Dropbox"], ["d", "AWS"], ["e", "Microsoft Azure VM"]], "a": "a c", "at": "GitHub, Dropbox"}, {"q": "PHP runs on following platforms.", "o": [["a", "Linux"], ["b", "Excel"], ["c", "Word"], ["d", "Windows"], ["e", "PowerPoint"]], "a": "a d", "at": "Linux, Windows"}, {"q": "Following are the data types used in PHP ______", "o": [["a", "Boolean"], ["b", "text"], ["c", "Number"], ["d", "Array"], ["e", "Memo"]], "a": "a d", "at": "Boolean, Array"}, {"q": "The execution phase consists of __________and ________", "o": [["a", "Order"], ["b", "Delivery"], ["c", "Pre-Sales"], ["d", "Execution"], ["e", "Negotiate"]], "a": "a b", "at": "Order, Delivery"}], "s5": [{"q": "Following are the types of CSS _________", "o": [["a", "Inline"], ["d", "External"], ["b", "Internal"], ["e", "Multiple"], ["c", "Object"], ["f", "Multilevel"]], "a": "a b d", "at": "Inline, Internal, External"}, {"q": "Features of PHP are ________", "o": [["a", "Difficult"], ["d", "Platform Independent"], ["b", "Simple"], ["e", "Error Reporting"], ["c", "Error creating"], ["f", "Platform Dependent"]], "a": "b d e", "at": "Simple, Platform Independent, Error Reporting"}], "s6": {"A": [["a", "M-Commerce"], ["b", "Social Commerce"], ["c", "EDI"], ["d", "Trade Cycle"]], "B": [["1", "Form of E-commerce that involves social media"], ["2", "Electronic interchange of business information"], ["3", "Buying and selling of goods and services through smart phone"], ["4", "Sell products to business"], ["5", "Presales & Execution"]]}, "s7": ["Explain how could you optimize image.", "Explain White Hat technique.", "Explain IaaS.", "What is AI?", "Explain advantages of IoT.", "Explain Digital Signature as security measure in E-Commerce.", "Explain Encryption as a security measure in E-Commerce.", "Write any 4 advantages of E-Governance."], "s8a": ["Write a program using html with following CSS specifications a) The page should contain heading as XII IT in blue color. b) Create Unordered list of topics in IT. c) Change the font to Comic Sans.", "Write Program using HTML with following CSS specifications: a) The background colour of the company name should be in green. b) The text colour of the company name should be red. c) The heading should be large with font \"Comic Sans MS\". d) The description of the company should be displayed in blue colour in a paragraph."], "s8b": ["Write JavaScript code to print square of a accepted number.", "Write JavaScript code to print multiplication of 2 numbers."]}, {"n": 10, "s1": [{"q": "In CSS, _______ property is used to set position for an element.", "a": "Position"}, {"q": "<met http-equiv=\"________\">, page session will get expire at specified date and time.", "a": "expires"}, {"q": "Title content should be upto to ____ characters.", "a": "60"}, {"q": "_____ hat strategies include duplicate content.", "a": "Black"}, {"q": "________ even handler occurs when an element gets focus.", "a": "onfocus"}, {"q": "__________ is a JavaScript based open source front end web framework developed for single page application.", "a": "Angular JS"}, {"q": "__________ computing is about creating a natural, human-like interaction including using the abilities to interpret speech and respond to it.", "a": "Cognitive"}, {"q": "5G Technologies may use a variety of _________", "a": "Spectrum Bands"}, {"q": "_______ method in PHP is used to check whether variable has value or not.", "a": "isset()"}, {"q": "E-wallet is a type of __________ account in which a user can store his/her money for any future online transaction.", "a": "pre-paid"}], "s2": [{"q": "Preload attribute specifies if and how the author thinks the video should be loaded when the web page loads.", "a": "TRUE"}, {"q": "Backlinks are links on one website that, when clicked, take the user to another site.", "a": "TRUE"}, {"q": "Iteration refers to the execution of statement of code for a fixed number of times or till the condition is satisfied.", "a": "TRUE"}, {"q": "In Client side scripting, the script resides on client computer and that can run on the client.", "a": "TRUE"}, {"q": "Private cloud is accessible to selected public rather than general public.", "a": "TRUE"}, {"q": "To check data type of variable var_put() method is used.", "a": "FALSE"}, {"q": "You need to pay for use of PHP.", "a": "FALSE"}, {"q": "Associative array contains one or more arrays.", "a": "FALSE"}, {"q": "The G2E is the internal part of G2G sector.", "a": "TRUE"}, {"q": "The After sales phase consists of Invoice and Payment.", "a": "FALSE"}], "s3": [{"q": "The _________ attribute of <input> tag specifies that an input field is read only.", "o": [["a", "required"], ["b", "autofocus"], ["c", "readonly"], ["d", "disabled"]], "a": "c", "at": "readonly"}, {"q": "The ID selector is written with the _____ character followed by the id name.", "o": [["a", "Period(.)"], ["b", "asterisks(*)"], ["c", "hash(#)"], ["d", "copyright"]], "a": "c", "at": "hash(#)"}, {"q": "If it is singular tag for e.g. <img> it should be self enclosed like _______", "o": [["a", "<img>"], ["b", "<\/img>"], ["c", "<img />"], ["d", "<\/img/>"]], "a": "c", "at": "<img />"}, {"q": "________ SEO techniques that search engines recommends as apart of good design.", "o": [["a", "White Hat"], ["b", "Black Hat"], ["c", "On-page"], ["d", "Off-Page"]], "a": "a", "at": "White Hat"}, {"q": "________ method of string object removes whitespace from both sides of a string.", "o": [["a", "trim()"], ["b", "substr()"], ["c", "indexOf()"], ["d", "substring()"]], "a": "a", "at": "trim()"}, {"q": "The ________ property is useful for getting html element and changing its content.", "o": [["a", "write"], ["b", "URL"], ["c", "innerHTML"], ["d", "writeln"]], "a": "c", "at": "innerHTML"}, {"q": "PaaS stand for __________", "o": [["a", "Platform as a Service · Section"], ["b", "Platform as a self"], ["c", "Platform as Secure"], ["d", "Platform as a"]], "a": "a", "at": "Platform as a Service · Section"}, {"q": "______ is a variable which can hold more than one value at a time.", "o": [["a", "Array"], ["b", "Method"], ["c", "Objects"], ["d", "Constant"]], "a": "a", "at": "Array"}, {"q": "_____ function removes whitespace and other predefined characters from both sides of a string.", "o": [["a", "trim()"], ["b", "strlen()"], ["c", "straps()"], ["d", "strrev()"]], "a": "a", "at": "trim()"}, {"q": "Warranty and After Sales steps are performed in _______ phase of Trade Cycle.", "o": [["a", "Pre-Sales"], ["b", "Execution"], ["c", "After Sales"], ["d", "Settlement"]], "a": "c", "at": "After Sales"}], "s4": [{"q": "Following are the values of Display properties _______", "o": [["a", "Middle"], ["c", "Block"], ["d", "top"], ["b", "Inline"], ["e", "bottom"]], "a": "b c", "at": "Inline, Block"}, {"q": "Following are the values of border property:", "o": [["a", "solid"], ["b", "groove"], ["c", "gentle"], ["e", "underline"], ["d", "strike"]], "a": "a b", "at": "solid, groove"}, {"q": "Following are the attributes of <input type=\"image\">", "o": [["a", "width"], ["b", "min"], ["c", "required"], ["d", "height"], ["e", "max"]], "a": "a d", "at": "width, height"}, {"q": "SEO audit tool are ________ and ________", "o": [["a", "SEOptimer"], ["b", "SEOptimizer"], ["c", "Seomator"], ["d", "SEO Auditor"], ["e", "Seomatize"]], "a": "a c", "at": "SEOptimer, Seomator"}, {"q": "Following are the methods of String object:", "o": [["a", "charAt()"], ["b", "width"], ["c", "length"], ["d", "trim()"], ["e", "blur()"]], "a": "a d", "at": "charAt(), trim()"}, {"q": "Following properties of Number Obj4ect returns the largest minimum and maximum value ______", "o": [["a", "MIN_VALUE"], ["b", "MAX_VALUE"], ["c", "LOW_VALUE"], ["d", "toUpperCase()"], ["e", "sqrt()"]], "a": "a b", "at": "MIN_VALUE, MAX_VALUE"}, {"q": "Example of IaaS are _____", "o": [["a", "AmaZon Web Services"], ["c", "GitHub"], ["e", "SAP"], ["b", "Microsoft Azure VM"], ["d", "Google G Suit"]], "a": "a b", "at": "AmaZon Web Services, Microsoft Azure VM"}, {"q": "________ has limits on the amount of information to sends whereas ______ has no limits on the amount of information to send.", "o": [["a", "Value"], ["c", "GET"], ["d", "POST"], ["b", "method"], ["e", "FORM"]], "a": "c d", "at": "GET, POST"}, {"q": "Variables are used for storing values such as _____ and ______", "o": [["a", "Methods"], ["c", "Character Strings"], ["b", "Numeric values"], ["d", "Functions"], ["e", "Loops"]], "a": "b c", "at": "Numeric values, Character Strings"}, {"q": "Following are the phases of Trade Cycle _____", "o": [["a", "Pre-sales"], ["c", "Trade Cycle"], ["b", "EDI"], ["d", "Execution"], ["e", "Warranty"]], "a": "a d", "at": "Pre-sales, Execution"}], "s5": [{"q": "Type of Selectors used in CSS are __________", "o": [["a", "Group"], ["d", "block"], ["b", "grouping"], ["e", "class"], ["c", "universal"], ["f", "static"]], "a": "a c e", "at": "Group, universal, class"}, {"q": "Features of JavaScript are __________", "o": [["a", "Need of special software"], ["d", "It can not create new functions"], ["b", "It can handle date and time effectively"], ["e", "It supports event based programming"], ["c", "It cannot create new functions"], ["f", "It is platform dependent scripting language"]], "a": "b c e", "at": "It can handle date and time effectively, It cannot create new functions, It supports event based programming"}], "s6": {"A": [["a", "<input type=\"datetime-local\">"], ["b", "<input type=\"tel\">"], ["c", "Disabled"], ["d", "Placeholder"]], "B": [["1", "Defines a date picker"], ["2", "Defines input field that contains telephone number"], ["3", "It acts as a temporary label"], ["4", "Specifies input field is read only"], ["5", "This acts as a temporary label"]]}, "s7": ["State the types of SEO.", "Explain White Hat technique.", "Explain advantages of IoT.", "Write a note on 5G.", "Explain benefits of Cloud Computing.", "State two examples of G2E services.", "Explain Digital Signature as security measure in E-Commerce.", "Describe process of encryption."], "s8a": ["Write HTML code for displaying form with title Employee Login. It should have provision to take employee name, data of joining, and department. Use checkboxes for selecting departments as HR, purchase, Sales. Buttons should be provided for submitting and clearing data.", "Write HTML5 code with CSS as follows: a) Create ordered list with names of tourist cities. b) Create unordered list with tourist places of those cities. c) Divide the list into two sections left and right by using CSS."], "s8b": ["Write JavaScript code when user click on button, it will display sum of even numbers from 1 to 10.", "Write JavaScript code to calculate the average of three numbers."]}, {"n": 11, "s1": [{"q": "_________ is the service of providing storage space.", "a": "Web hosting"}, {"q": "_________ value of display property is used to display an element as block element.", "a": "block"}, {"q": "__________ is an online program or a software that helps users to search for information on world wide web.", "a": "Search Engine"}, {"q": "_______ SEO is concerned with website-website relationship.", "a": "Off-page"}, {"q": "_______ event handler occurs when page/image has been loaded", "a": "onload"}, {"q": "_________ method set the seconds of a date object.", "a": "setSeconds()"}, {"q": "_________ provides a platform with tools to test, develop and host application in the same environment.", "a": "PaaS"}, {"q": "IoT helps to __________ human efforts.", "a": "reduce"}, {"q": "________ are specified after the function name, inside the parentheses.", "a": "arguments"}, {"q": "Transfer is used when money is sent from one bank account to another.", "a": "Bank"}], "s2": [{"q": "Multiple attribute works with input type text and image.", "a": "FALSE"}, {"q": "Keyword research and analysis is an important part of Seo.", "a": "TRUE"}, {"q": "cbrt() method of math object gives cube root of a number.", "a": "TRUE"}, {"q": "length property returns the number of characters in a string.", "a": "TRUE"}, {"q": "Creation cost is high in AI.", "a": "TRUE"}, {"q": "strlower() function converts a string to lower case.", "a": "FALSE"}, {"q": "substr() function returns part of a string.", "a": "TRUE"}, {"q": "For each loop works only on arrays.", "a": "TRUE"}, {"q": "NEFT, IMPS, etc. are the examples of Bank transfer.", "a": "TRUE"}, {"q": "Mobile payment apps are UPI, Paytm, Paypal, etc.", "a": "TRUE"}], "s3": [{"q": "<input type=\"_______\"> defines a field select field and a Browse button for file uploads.", "o": [["a", "tel"], ["b", "file"], ["c", "search"], ["d", "range"]], "a": "b", "at": "file"}, {"q": "_________ selector selects the id attribute of an HTMl element to select a specific element.", "o": [["a", "ID"], ["b", "Class"], ["c", "Grouping"], ["d", "Universal"]], "a": "a", "at": "ID"}, {"q": "Image tag with _______ attribute gives information about the image.", "o": [["a", "alt"], ["b", "src"], ["c", "height"], ["d", "width"]], "a": "a", "at": "alt"}, {"q": "If it is singular tag for e.g. <img> it should be self enclosed like _______", "o": [["a", "<img>"], ["b", "<\/img>"], ["c", "<img />"], ["d", "<\/img/>"]], "a": "c", "at": "<img />"}, {"q": "_______ event handler occurs when page/image has been loaded", "o": [["a", "onblur"], ["b", "onsubmit"], ["c", "onload"], ["d", "onunload"]], "a": "c", "at": "onload"}, {"q": "_________ method set the month of a date object.", "o": [["a", "setTime()"], ["b", "getDay()"], ["c", "setMonth()"], ["d", "getDate()"]], "a": "c", "at": "setMonth()"}, {"q": "_______ enables organization to focus on development without having a worry about underplaying infrastructure.", "o": [["a", "IaaS"], ["b", "PaaS"], ["c", "SaaS"], ["d", "API"]], "a": "b", "at": "PaaS"}, {"q": "_________ is an array of variable passed via the URL parameters.", "o": [["a", "$_GET"], ["b", "#GET"], ["c", "._GET"], ["d", "@_GET"]], "a": "a", "at": "$_GET"}, {"q": "A _______ is a block of statements that can be used repeatedly in a program.", "o": [["a", "function"], ["b", "class"], ["c", "method"], ["d", "variable"]], "a": "a", "at": "function"}, {"q": "_________ type of e-governance refers to the government services which enable citizens to get access to wide variety of public services.", "o": [["a", "G2E"], ["b", "G2C"], ["c", "G2B"], ["d", "G2G"]], "a": "b", "at": "G2C"}], "s4": [{"q": "To create items in definition list _______ and ______ tag are used.", "o": [["a", "<dt>"], ["b", "<dd>"], ["c", "<dm>"], ["d", "<ul>"], ["e", "<ol>"]], "a": "a b", "at": "<dt>, <dd>"}, {"q": "Image maps are of two types __________", "o": [["a", "My side"], ["b", "client side"], ["c", "host side"], ["d", "server side"], ["e", "mid server"]], "a": "b d", "at": "client side, server side"}, {"q": "Following are the values of Display properties _______", "o": [["a", "Middle"], ["c", "Block"], ["d", "top"], ["e", "bottom"], ["b", "Inline"]], "a": "b c", "at": "Inline, Block"}, {"q": "The page content optimization can be done by using keywords in _________ and ______", "o": [["a", "<font>"], ["c", "<hr>"], ["d", "<meta>"], ["b", "<title>"], ["e", "<input>"]], "a": "b d", "at": "<title>, <meta>"}, {"q": "Following properties of Number Obj4ect returns the largest minimum and maximum value ______", "o": [["a", "MIN_VALUE"], ["b", "MAX_VALUE"], ["c", "LOW_VALUE"], ["d", "toUpperCase()"], ["e", "sqrt()"]], "a": "a b", "at": "MIN_VALUE, MAX_VALUE"}, {"q": "Following are the methods of Date object _______", "o": [["a", "setDateTime()"], ["c", "getTime()"], ["d", "getDay()"], ["b", "getDateTime()"], ["e", "getMonthDay()"]], "a": "c d", "at": "getTime(), getDay()"}, {"q": "Primary service models of cloud computing are ______", "o": [["a", "SaaS"], ["b", "PaaS"], ["c", "FaaS"], ["d", "DaaS"], ["e", "CaaS"]], "a": "a b", "at": "SaaS, PaaS"}, {"q": "________ has limits on the amount of information to sends whereas ______ has no limits on the amount of information to send.", "o": [["a", "Value"], ["c", "GET"], ["d", "POST"], ["b", "method"], ["e", "FORM"]], "a": "c d", "at": "GET, POST"}, {"q": "Following are the data types used in PHP ______", "o": [["a", "Boolean"], ["b", "text"], ["c", "Number"], ["d", "Array"], ["e", "Memo"]], "a": "a d", "at": "Boolean, Array"}, {"q": "Application of M-Commerce are ______________", "o": [["a", "E-bill payment"], ["b", "local Commerce"], ["c", "Mobile Banking"], ["d", "Social Commerce"], ["e", "Govern Commerce"]], "a": "a c", "at": "E-bill payment, Mobile Banking"}], "s5": [{"q": "Following attributes of <audio> and <video> tags does not have any values.", "o": [["a", "autoplay"], ["d", "muted"], ["b", "controls"], ["e", "loop"], ["c", "src"], ["f", "href"]], "a": "a b d", "at": "autoplay, controls, muted"}, {"q": "PHP runs on following platforms", "o": [["a", "Systems"], ["d", "Excel"], ["b", "Words"], ["e", "Unix"], ["c", "Linux"], ["f", "Windows"]], "a": "c e f", "at": "Linux, Unix, Windows"}], "s6": {"A": [["a", "Universal Selector"], ["b", "Selector"], ["c", "Pattern"], ["d", "<input type=\"range\">"]], "B": [["1", "It indicates the HTML element you want to style"], ["2", "specifies regular expression to check input values"], ["3", "Defines a week control"], ["4", "Defines a range control"], ["5", "Used as wild character"]]}, "s7": ["State the types of SEO.", "Explain Keyword Search.", "Explain the types of Cloud Computing.", "Explain PaaS", "What is AI?", "Write any four advantages of e-governance.", "Explain M-Commerce.", "Explain MIS."], "s8a": ["Create a web page to collect information from a student regarding course details which includes name of student, address, pin code gender and Course and send a response to the server to submit data.", "Design a web page that should accept name of the user, Email ID, Number of years completed in office, Office phone Number(compulsory), image with submit button."], "s8b": ["Write JavaScript code to accept two dates and find the difference in those dates.", "Write JavaScript code to accept two numbers and display the largest number."]}, {"n": 12, "s1": [{"q": "The _______ property in CSS defines how the components are going to be placed on the web page.", "a": "Display"}, {"q": "___________ property helps in controlling the horizontal spacing between characters of text.", "a": "letter-spacing"}, {"q": "________ is a powerful tool in promoting a website.", "a": "Social bookmarking"}, {"q": "_________ SEO include link building, increasing link popularity by submitting open directories.", "a": "Off-Page"}, {"q": "_______ property of Number object represents not a number value.", "a": "NaN"}, {"q": "_________ method of string object returns the character at the specified position.", "a": "charAt()"}, {"q": "IoT helps to __________ human efforts.", "a": "reduce"}, {"q": "In ________ all the services and supporting infrastructure are shared across multiple users.", "a": "public cloud"}, {"q": "________ is an array of variables passed via the URL parameters.", "a": "$_GET"}, {"q": "EDI is _________ exchange of information.", "a": "electronic"}], "s2": [{"q": "Strike-through value is used to add strike-through marks on text in text-decoration property of CSS.", "a": "FALSE"}, {"q": "Most of the times recently opened tag will be closed first.", "a": "TRUE"}, {"q": "Server side scripting the scripts resides on web server.", "a": "FALSE"}, {"q": "The new keyword is used to create new object in JavaScript.", "a": "TRUE"}, {"q": "Computer is programmed properly with artificial intelligence gives 100% accuracy.", "a": "TRUE"}, {"q": "The len() function is used to return the length of an array.", "a": "FALSE"}, {"q": "Multi-dimensional arrays are the arrays with named keys.", "a": "FALSE"}, {"q": "A variable name can contain only alpha-numeric characters and underscores.", "a": "TRUE"}, {"q": "Digital Signature is an electronic passwords that allows organization to exchange data securely over the Internet using PKI.", "a": "FALSE"}, {"q": "The execution phase consists of Order and Delivery.", "a": "TRUE"}], "s3": [{"q": "The ID selector is written with the _____ character followed by the id name.", "o": [["a", "Period(.)"], ["b", "asterisks(*)"], ["c", "hash(#)"], ["d", "copyright"]], "a": "c", "at": "hash(#)"}, {"q": "A class selector is used with ______ character followed by the class name.", "o": [["a", "Period(.)"], ["b", "asterisks(*)"], ["c", "hash(#)"], ["d", "copyright"]], "a": "a", "at": "Period(.)"}, {"q": "SEO is useful in ______ number of visitors to a website.", "o": [["a", "decreasing"], ["b", "increasing"], ["c", "removing"], ["d", "analyzing"]], "a": "b", "at": "increasing"}, {"q": "Title contents should be up to ____ characters.", "o": [["a", "60"], ["b", "65"], ["c", "50"], ["d", "70"]], "a": "a", "at": "60"}, {"q": "_________ scripts requires web server software to execute.", "o": [["a", "Client side"], ["b", "Software side"], ["c", "Server side"], ["d", "Website"]], "a": "c", "at": "Server side"}, {"q": "_________ method of date object returns the minutes.", "o": [["a", "getHours()"], ["b", "getMonth()"], ["c", "now()"], ["d", "getMinutes()"]], "a": "d", "at": "getMinutes()"}, {"q": "Chatbot are example of _____________", "o": [["a", "Digital Assistance"], ["b", "Neural network"], ["c", "Fifth Generation"], ["d", "5G"]], "a": "a", "at": "Digital Assistance"}, {"q": "_____ function removes whitespace and other predefined characters from both sides of a string.", "o": [["a", "trim()"], ["b", "strlen()"], ["c", "straps()"], ["d", "strrev()"]], "a": "a", "at": "trim()"}, {"q": "_______ arrays are arrays containing one or more arrays.", "o": [["a", "Multi-dimensional"], ["b", "indexed"], ["c", "Associative"], ["d", "Numbered"]], "a": "a", "at": "Multi-dimensional"}, {"q": "_________ Commerce scope is local.", "o": [["a", "Electronic"], ["b", "Traditional"], ["c", "Digital"], ["d", "Divisional"]], "a": "b", "at": "Traditional"}], "s4": [{"q": "Shape attribute of <area> tag can have following values", "o": [["a", "square"], ["c", "circle"], ["d", "star"], ["b", "rect"], ["e", "rectangle"]], "a": "b c", "at": "rect, circle"}, {"q": "Charset attribute of <meta> tag use _________ for Indian characters and _________ for Chinese character.", "o": [["a", "UTF-8"], ["b", "Big5"], ["c", "UTF-2"], ["d", "Big B"], ["e", "UEFT-8"]], "a": "a b", "at": "UTF-8, Big5"}, {"q": "Image maps are of two types __________", "o": [["a", "My side"], ["b", "client side"], ["c", "host side"], ["d", "server side"], ["e", "mid server"]], "a": "b d", "at": "client side, server side"}, {"q": "Types of SEO:", "o": [["a", "on-page SEO"], ["b", "White hat SEO"], ["c", "Off-page SEO"], ["d", "Black Hat SEO"], ["e", "Blue hat SEO"]], "a": "a c", "at": "on-page SEO, Off-page SEO"}, {"q": "Following methods are used to create Array variable in JavaScript", "o": [["a", "var a = \"One, two\","], ["c", "array a = (\"One\", \"two\"),"], ["b", "var-a[\"One\",\"Two\",\"Three\"];"], ["d", "var a = new Array (\"One\",\"Two\",\"Three\");"], ["e", "var a = [\"One\",\"Two\",\"Three\"];"]], "a": "d e", "at": "var a = new Array (\"One\",\"Two\",\"Three\");, var a = [\"One\",\"Two\",\"Three\"];"}, {"q": "Following are the methods of Window object _____", "o": [["a", "open()"], ["b", "status"], ["c", "closed"], ["d", "close()"], ["e", "blur()"]], "a": "a d", "at": "open(), close()"}, {"q": "Following are the type of cloud:", "o": [["a", "Public Cloud"], ["b", "Private Cloud"], ["c", "Personal Cloud"], ["d", "Secure Cloud"], ["e", "SAP"]], "a": "a b", "at": "Public Cloud, Private Cloud"}, {"q": "PHP runs on following platforms.", "o": [["a", "Linux"], ["b", "Excel"], ["c", "Word"], ["d", "Windows"], ["e", "PowerPoint"]], "a": "a d", "at": "Linux, Windows"}, {"q": "Comments are of _______ and _____ type.", "o": [["a", "single line"], ["b", "no line"], ["c", "two line"], ["d", "multi-line"], ["e", "paragraph"]], "a": "a d", "at": "single line, multi-line"}, {"q": "Encryption is of two types _______ and _________", "o": [["a", "Plaintext"], ["b", "symmetric"], ["c", "coded text"], ["d", "asymmetric"], ["e", "cipher text"]], "a": "b d", "at": "symmetric, asymmetric"}], "s5": [{"q": "Following are the attribute of <ol> tag", "o": [["a", "loop"], ["d", "reversed"], ["b", "type"], ["e", "start"], ["c", "name"], ["f", "src"]], "a": "b d e", "at": "type, reversed, start"}, {"q": "In PHP three types of arrays are _______", "o": [["a", "inside"], ["d", "associate"], ["b", "multiple"], ["e", "outside"], ["c", "indexed"], ["f", "multi-dimensional"]], "a": "c d f", "at": "indexed, associate, multi-dimensional"}], "s6": {"A": [["a", "Presale"], ["b", "Execution"], ["c", "Settlement"], ["d", "After-Sales"]], "B": [["1", "Consists of Order and Delivery"], ["2", "Consists of Warranty and After sales"], ["3", "Consists of Invoice and Payment"], ["4", "Consists of Search and negotiate"], ["5", "Consists bargaining and warranty"]]}, "s7": ["Explain Keyword Search.", "Explain White Hat technique.", "List the models of Cloud Computing.", "What are the disadvantages of AI?", "What is Cloud Computing?", "Write any four advantages of e-governance.", "What is Trade cycle? What is settlement phase of Trade cycle?", "Explain G2C E-Governance in short."], "s8a": ["Write Html5 code with CSS as follows: a) To create form to accept name, age, email address, from the user. b) Create a submit button to send the data. c) The heading of the form should have a background colour and a different font style..", "Write a html program to create registration form to accept name, mobile no., date of birth. The form should have register caption in the button to submit the data."], "s8b": ["Write JavaScript code to check whether the number is odd or even.", "Write JavaScript code to print division of 2 numbers."]}, {"n": 13, "s1": [{"q": "___________ property is used to control the font of the text in the webpage.", "a": "font-family"}, {"q": "_________ can control the layout of multiple web pages all at once.", "a": "CSS"}, {"q": "_____ hat strategies include duplicate content.", "a": "Black"}, {"q": "_____________ service allows you to save, organize and share bookmarks with other users.", "a": "Bookmarking"}, {"q": "________ method of string object convert a string to upper case.", "a": "toUpperCase()"}, {"q": "_______ method of math object returns the highest valued number in a list of numbers.", "a": "max()"}, {"q": "In Iaas __________ is scalable depending on processing and storage needs.", "a": "Infrastructure"}, {"q": "GitHub is an example of _______", "a": "SaaS"}, {"q": "________ is an array of variables passed via the URL parameters.", "a": "$_GET"}, {"q": "The ______ is the internal part of G2G sector.", "a": "G2E"}], "s2": [{"q": "<input type=\"week\"> defines the control for entering a week.", "a": "FALSE"}, {"q": "Title content should up to 80 characters.", "a": "FALSE"}, {"q": "Continue statement is used to skip statement block and take the control at the beginning for next iteration.", "a": "TRUE"}, {"q": "confirm() method of window object displays the confirm dialog box containing message with ok and cancel button.", "a": "TRUE"}, {"q": "Cloud computing solution are inexpensive that the actual overall infrastructure.", "a": "TRUE"}, {"q": "str_word_count() function counts the number of words in a string.", "a": "TRUE"}, {"q": "Array index always starts with zero.", "a": "TRUE"}, {"q": "Variables can store data of different types.", "a": "TRUE"}, {"q": "E-wallet is an electronic card which is used for transactions made online through a computer or smartphone.", "a": "TRUE"}, {"q": "The G2G refers to the interaction between different government departments, organization and agencies.", "a": "TRUE"}], "s3": [{"q": "Using _____ attribute of <audio> tag the audio will start playing as soon as it is ready.", "o": [["a", "autoplay"], ["b", "loop"], ["c", "muted"], ["d", "controls"]], "a": "a", "at": "autoplay"}, {"q": "Absolute positioning property positions the element at the specified coordinates relative to screen _____ corner.", "o": [["a", "Top-left"], ["b", "Top-right"], ["c", "Top-bottom"], ["d", "Top-corner"]], "a": "a", "at": "Top-left"}, {"q": "_________ is concern with White Hat SEO.", "o": [["a", "well-labeled images"], ["b", "duplicate content"], ["c", "invisible text"], ["d", "stuffed keyword"]], "a": "a", "at": "well-labeled images"}, {"q": "ON-Page SEO is concerned with information that is displayed to the _______", "o": [["a", "end user"], ["b", "server user"], ["c", "server program"], ["d", "developer"]], "a": "a", "at": "end user"}, {"q": "The way in which HTML document content is accessed and modified is called as _________", "o": [["a", "Design Object Model"], ["b", "Develop Object Model"], ["c", "Do Object Model"], ["d", "Document Object Model"]], "a": "d", "at": "Document Object Model"}, {"q": "_______ property of Array object reflect number of elements in array.", "o": [["a", "index"], ["b", "length"], ["c", "NaN"], ["d", "Value"], ["d", ""]], "a": "b", "at": "length"}, {"q": "IaaS stand for __________", "o": [["a", "Infrastructure as a Service"], ["b", "Infrastructure as a self"], ["d", "Infrastructure as a Section"], ["c", "Infrastructure as a Secure"]], "a": "a", "at": "Infrastructure as a Service"}, {"q": "_______ arrays are the arrays with named keys.", "o": [["a", "Indexed"], ["b", "Associative"], ["c", "Dimensional"], ["d", "Normal"]], "a": "b", "at": "Associative"}, {"q": "_______ arrays are arrays containing one or more arrays.", "o": [["a", "Multi-dimensional"], ["b", "indexed"], ["c", "Associative"], ["d", "Numbered"]], "a": "a", "at": "Multi-dimensional"}, {"q": "_________ Commerce is a subset of electronic commerce that involves social media like Facebook, Instagram and Twitter.", "o": [["a", "Local"], ["b", "Divisional"], ["c", "National"], ["d", "Social"]], "a": "d", "at": "Social"}], "s4": [{"q": "Charset attribute of <meta> tag use _________ for Indian characters and _________ for Chinese character.", "o": [["a", "UTF-8"], ["b", "Big5"], ["c", "UTF-2"], ["d", "Big B"], ["e", "UEFT-8"]], "a": "a b", "at": "UTF-8, Big5"}, {"q": "Following are the values of type attribute are <ol> tag ________", "o": [["a", "i"], ["b", "1"], ["c", "5"], ["d", "z"], ["e", "T"]], "a": "a b", "at": "i, 1"}, {"q": "A CSS rule set contains ___________ and ____________ block.", "o": [["a", "value"], ["b", "selector"], ["c", "declaration block"], ["d", "property"], ["e", "attribute"]], "a": "b c", "at": "selector, declaration block"}, {"q": "The page content optimization can be done by using keywords in _________ and ______", "o": [["a", "<font>"], ["c", "<hr>"], ["d", "<meta>"], ["b", "<title>"], ["e", "<input>"]], "a": "b d", "at": "<title>, <meta>"}, {"q": "Following methods of Date object returns the number of milliseconds", "o": [["a", "getTime()"], ["b", "getDate()"], ["c", "getTime()"], ["d", "now()"], ["e", "getMonth()"]], "a": "c d", "at": "getTime(), now()"}, {"q": "Following are the event handlers in JavaScript __________", "o": [["a", "onsubmit"], ["b", "write()"], ["c", "onchange"], ["d", "writeln()"], ["e", "status()"]], "a": "a c", "at": "onsubmit, onchange"}, {"q": "Primary service models of cloud computing are ______", "o": [["a", "SaaS"], ["b", "PaaS"], ["c", "FaaS"], ["d", "DaaS"], ["e", "CaaS"]], "a": "a b", "at": "SaaS, PaaS"}, {"q": "PHP is compatible with following servers.", "o": [["a", "Unix"], ["b", "XAMMP"], ["c", "Linux"], ["d", "Apache"], ["e", "IIG"]], "a": "b d", "at": "XAMMP, Apache"}, {"q": "Form data can be submitted by ______ or ______ method.", "o": [["a", "Return"], ["c", "GET"], ["d", "POST"], ["b", "forward"], ["e", "server"]], "a": "c d", "at": "GET, POST"}, {"q": "Encryption consist of two processes ________ and ________", "o": [["a", "encryption"], ["b", "signature"], ["c", "decryption"], ["d", "digitization"], ["e", "security"]], "a": "a c", "at": "encryption, decryption"}], "s5": [{"q": "Select the correct style properties", "o": [["a", "Black color"], ["d", "align-margin"], ["b", "font-family"], ["e", "font-size"], ["c", "alignment"], ["f", "background-color"]], "a": "b e f", "at": "font-family, font-size, background-color"}, {"q": "Programming Languages for server side programming are:", "o": [["a", "PHP"], ["d", "Python"], ["b", "Windows"], ["e", "Unix"], ["c", "Linux"], ["f", "Java and JSP"]], "a": "a d f", "at": "PHP, Python, Java and JSP"}], "s6": {"A": [["a", "<ol>"], ["b", "<li>"], ["c", "<dt>"], ["d", "<dl>"]], "B": [["1", "Defines definitions list"], ["2", "To define unorderd list"], ["3", "specifies definition term"], ["4", "Defines ordered list"], ["5", "Specifies list items"]]}, "s7": ["Explain any two page content optimization points.", "State the types of SEO.", "Explain SaaS.", "Explain benefits of Cloud Computing.", "Explain PaaS", "Explain M-Commerce.", "Which are the 4 phases of E-Commerce?", "What is Trade cycle? What is aftersales phase of Trade cycle?"], "s8a": ["Write a html program to insert inline frame on web page. Use xyz html file as a source for inline frame. Size of inline frame should be 100x100 pizels.", "Write a html program to display Maharashtra State Board in blue color and font size 30 pixels using internal CSS. Give background colour yellow for the web page."], "s8b": ["Write JavaScript code to print division of 2 numbers.", "Write JavaScript code to print multiplication of 2 numbers."]}, {"n": 14, "s1": [{"q": "_________ position property is used to set the element relative to its normal position.", "a": "relative"}, {"q": "The __________ tag describes aspects of contents of a web page.", "a": "<meta>"}, {"q": "__________ is an online program or a software that helps users to search for information on world wide web.", "a": "Search Engine"}, {"q": "SMO stands for ______", "a": "Social Media optimization"}, {"q": "The index of the first element of an array is _______", "a": "Zero"}, {"q": "_________ event handler occurs when user leaves field or looses focus of an element", "a": "onblur"}, {"q": "________ computing solutions are more reliable than in-house I.T. infrastructure.", "a": "Cloud"}, {"q": "IaaS stands for ________", "a": "Infrastructure as a Service"}, {"q": "_________ are the statements in PHP code, which are not visible in the output of the program.", "a": "Comments"}, {"q": "__________ commerce trading activities are online via the internet and can be considered automatic.", "a": "Electronic"}], "s2": [{"q": "Reversed attribute specifies that the items of the list are specified in the reverse order.", "a": "TRUE"}, {"q": "White Hat strategies include duplicate content.", "a": "FALSE"}, {"q": "Continue statement is used to skip statement block and take the control at the beginning for next iteration.", "a": "TRUE"}, {"q": "DOM stands for Document Original Model.", "a": "FALSE"}, {"q": "In SaaS a service provider delivers software and application through the internet.", "a": "TRUE"}, {"q": "A variable name can contain only alpha-numeric characters and underscores.", "a": "TRUE"}, {"q": "PHP files are saved with .html extension.", "a": "FALSE"}, {"q": "Cookies store visited page on browser to optimize search.", "a": "TRUE"}, {"q": "Trade Cycle is the series of exchanges between a customer and supplier that take place when a commercial exchange is executed.", "a": "TRUE"}, {"q": "Encryption is used to protect user information being sent between browser and a server.", "a": "TRUE"}], "s3": [{"q": "_______ value is used to display an element as an block element.", "o": [["a", "Inline"], ["b", "block"], ["c", "none"], ["d", "block-inline"]], "a": "b", "at": "block"}, {"q": "The _________ attribute of <input> tag is used to apply CSS style to a group of input elements.", "o": [["a", "class"], ["b", "group"], ["c", "name"], ["d", "id"]], "a": "a", "at": "class"}, {"q": "SEO Audit analyze websites ________", "o": [["a", "users"], ["b", "health"], ["c", "visitors"], ["d", "rank"]], "a": "b", "at": "health"}, {"q": "SEO is a subset of _________", "o": [["a", "Search Engine Marketing"], ["b", "Search Engine Option"], ["c", "Search Engine Organizing"], ["d", "Search Engine Optimization"]], "a": "a", "at": "Search Engine Marketing"}, {"q": "___________ method of DOM object adds a newline character after each statement.", "o": [["a", "close()"], ["b", "writeln()"], ["c", "read()"], ["d", "readOnly()"]], "a": "b", "at": "writeln()"}, {"q": "_______ loop combines initialization, condition and loop iteration in single statement.", "o": [["a", "for"], ["b", "break"], ["c", "switch"], ["d", "continue"]], "a": "a", "at": "for"}, {"q": "_________ involves analyzing and understanding human language and responding it.", "o": [["a", "Natural Language Processing · Digital Assistance"], ["b", "Computer vision"], ["c", "Neural network"]], "a": "a", "at": "Natural Language Processing · Digital Assistance"}, {"q": "________ function counts the number of words in a string.", "o": [["a", "strlen()"], ["b", "str_word_count()"], ["c", "substr()"], ["d", "trim()"]], "a": "b", "at": "str_word_count()"}, {"q": "A _______ is a block of statements that can be used repeatedly in a program.", "o": [["a", "function"], ["b", "class"], ["c", "method"], ["d", "variable"]], "a": "a", "at": "function"}, {"q": "Mobile Banking, E-bill payment, ticket booking are the examples of _______", "o": [["a", "EDI"], ["b", "Trade Cycle"], ["c", "M-Commerce"], ["d", "Digital Certificate"]], "a": "c", "at": "M-Commerce"}], "s4": [{"q": "Auto complete attribute of <input> tag has _______ and ______ values", "o": [["a", "on"], ["b", "off"], ["c", "start"], ["d", "stop"], ["e", "begin"]], "a": "a b", "at": "on, off"}, {"q": "Following are the values of type attribute of <input> tag", "o": [["a", "minimum"], ["c", "date"], ["d", "email"], ["b", "maximum"], ["e", "readonly"]], "a": "c d", "at": "date, email"}, {"q": "Shape attribute of <area> tag can have following values", "o": [["d", ""], ["a", "square"], ["c", "circle"], ["d", "star"], ["b", "rect"], ["e", "rectangle"]], "a": "b c", "at": "rect, circle"}, {"q": "Other factor to rank the website higher are ________ and ______", "o": [["a", "Desktop friendly"], ["b", "Speed of the website"], ["c", "Creating robots.txt"], ["d", "No backlinks"], ["e", "No external links"]], "a": "b c", "at": "Speed of the website, Creating robots.txt"}, {"q": "Following are the properties of Window object____", "o": [["a", "name"], ["b", "location"], ["c", "alert()"], ["d", "confirm()"], ["e", "blur()"]], "a": "a b", "at": "name, location"}, {"q": "Following are the methods of Math objects _______", "o": [["a", "substr()"], ["c", "trim()"], ["d", "random()"], ["b", "abs()"], ["e", "no option"]], "a": "b d", "at": "abs(), random()"}, {"q": "Disadvantages of AI are __________", "o": [["a", "Digital Assistance"], ["b", "Faster Decisions"], ["c", "Cost of creation"], ["d", "Unemployment"], ["e", "Daily application"]], "a": "c d", "at": "Cost of creation, Unemployment"}, {"q": "Comments are of _______ and _____ type.", "o": [["a", "single line"], ["b", "no line"], ["c", "two line"], ["d", "multi-line"], ["e", "paragraph"]], "a": "a d", "at": "single line, multi-line"}, {"q": "Comments in PHP is possible in following ways:", "o": [["a", "//"], ["b", "\\\\"], ["c", "/* and */"], ["d", "/# and #/"], ["e", "!"]], "a": "a c", "at": "//, /* and */"}, {"q": "Examples of successful implementation of E-Governance projects are _____ and ________", "o": [["a", "e-seva"], ["b", "e-mitra"], ["c", "e-tax"], ["d", "e-friend"], ["e", "e-trade"]], "a": "a b", "at": "e-seva, e-mitra"}], "s5": [{"q": "Following are the valid Css properties to control fonts _______", "o": [["a", "font-figure"], ["d", "font-weight"], ["b", "font-family"], ["e", "font-color"], ["c", "font-style"], ["f", "font-face"]], "a": "b c d", "at": "font-family, font-style, font-weight"}, {"q": "Methods of Window Object are ________", "o": [["a", "Name"], ["d", "focus()"], ["b", "blur()"], ["e", "closed"], ["c", "location"], ["f", "setTimeOut()"]], "a": "b d f", "at": "blur(), focus(), setTimeOut()"}], "s6": {"A": [["a", "Declaration block"], ["b", "border"], ["c", "letter-spacing"], ["d", "Grouping selector"]], "B": [["1", "To control horizontal spacing between characters"], ["2", "To select all the elements with same style definitions"], ["3", "Contains declarations separated by semicolon"], ["4", "Spacing between words"], ["5", "Adds the border to the webpage"]]}, "s7": ["Explain SEO Backlinks.", "Explain White Hat technique.", "What is Machine Learning and Deep Learning?", "Write a note on 5G.", "Explain PaaS", "Explain the modes of payment in E-Commerce.", "Write in short about M-Commerce.", "What is E-governance."], "s8a": ["Design a web page that should accept name of the user, Select Photo file for upload, Color picker tool, Website URL, Search box and submit button.", "Write html code to display a text XII Online Exams having font size 36, text color red and underline text effect using CSS."], "s8b": ["Write JavaScript code to input 3 digit number and find sum and product of its digit of the number use onblur event for the program.", "Write a JavaScript code to check number entered in textbox contains only numbers(digits, comma allowed) using inbuilt JavaScript function. If not sisplay message not a number."]}, {"n": 18, "s1": [{"q": "The _______ positioning property sets an element in a specific location and it is not affected by the flow of the page.", "a": "Absolute"}, {"q": "__________ will not be displayed on the web page.", "a": "Metadata"}, {"q": "One of the optimizing factor to improve images is by using _____ attribute.", "a": "alt"}, {"q": "SEO social bookmarking is very useful for ________ SEO optimization.", "a": "Off-page"}, {"q": "_________ method of array object joins two or more arrays and returns a copy of the joined arrays.", "a": "concat()"}, {"q": "_________ method of string object returns the character at the specified position.", "a": "charAt()"}, {"q": "_________ imitate the brain array of interconnected neurons.", "a": "Neutral networks"}, {"q": "_______ enables organization to focus on development without having a worry about underplaying infrastructure.", "a": "PaaS"}, {"q": "______ object helps to connect PHP code with any database server.", "a": "PDO()"}, {"q": "EDI is _________ exchange of information.", "a": "electronic"}], "s2": [{"q": "Image maps are of four types.", "a": "FALSE"}, {"q": "Well-labeled images are part of White Hat strategies.", "a": "TRUE"}, {"q": "For loop combines initializing, condition and loop iteration in single statement.", "a": "TRUE"}, {"q": "PHP, ASP.net, etc. are server side scripting languages.", "a": "TRUE"}, {"q": "In SaaS a service provider delivers software and application through the internet.", "a": "TRUE"}, {"q": "Strpos() function returns a string.", "a": "TRUE"}, {"q": "To check data type of variable var_put() method is used.", "a": "FALSE"}, {"q": "PHP is case sensitive only at the time of variable declaration.", "a": "TRUE"}, {"q": "C2C type of E-commerce deals with Business and Customer.", "a": "FALSE"}, {"q": "Encryption includes passwords, payment information and other personal information that should be considered private.", "a": "TRUE"}], "s3": [{"q": "AAC stands for _______", "o": [["a", "Auto Audio coding"], ["b", "Arrange Audio Coding"], ["d", "Advanced Arrange Coding"], ["c", "Advanced Audio Coding"]], "a": "c", "at": "Advanced Audio Coding"}, {"q": "___________ keeps the element float on right side of the container.", "o": [["a", "float: right"], ["b", "float:left"], ["c", "float:none"], ["d", "float:top"]], "a": "a", "at": "float: right"}, {"q": "SEO stands for ___________", "o": [["a", "Search Engine Optimizing"], ["b", "Search Engine Option"], ["c", "Search Engine Organizing"], ["d", "Search Engine Optimization"]], "a": "d", "at": "Search Engine Optimization"}, {"q": "__________ is used to analyze the website health.", "o": [["a", "Seo Audit"], ["b", "SEM"], ["c", "SMO"], ["d", "Index"]], "a": "a", "at": "Seo Audit"}, {"q": "To create an array in JavaScript the correct method is ___________", "o": [["a", "var d = new d [one, two, three]"], ["b", "var d = new d (one, two, three)"], ["c", "var arr = [\"One\", \"Two\", \"Three\"]"], ["d", "var d = (One), (Two), (Three)"]], "a": "c", "at": "var arr = [\"One\", \"Two\", \"Three\"]"}, {"q": "_________ method set the minutes of a date object.", "o": [["a", "setMinutes()"], ["b", "getDay()"]], "a": "a", "at": "setMinutes()"}, {"q": "IaaS stand for __________", "o": [["c", "now()"], ["d", "setHours()"], ["c", "var arr ="], ["a", "Infrastructure as a Service"], ["b", "Infrastructure as a self"], ["d", "Infrastructure as a Section"], ["c", "Infrastructure as a Secure"]], "a": "a", "at": "Infrastructure as a Service"}, {"q": "_______ function converts the first character of each word in a string to upper case.", "o": [["a", "substr()"], ["b", "strtolower()"], ["c", "trim()"], ["d", "ucwords()"]], "a": "d", "at": "ucwords()"}, {"q": "The form data is sent with the _______ method.", "o": [["a", "HTTP POST"], ["b", "FTP POST"], ["c", "STP POST"], ["d", "SMPT POST"]], "a": "a", "at": "HTTP POST"}, {"q": "License renewals and paying tax can be done through _________ type of E-Governance.", "o": [["a", "G2E"], ["b", "G2G"], ["c", "G2C"], ["d", "G2B"]], "a": "c", "at": "G2C"}], "s4": [{"q": "List item starts with <li> tag in _______ and _______ tags.", "o": [["a", "<dd>"], ["b", "<dt>"], ["c", "<ol>"], ["d", "<ul>"], ["e", "<dl>"]], "a": "c d", "at": "<ol>, <ul>"}, {"q": "Common audio formats are _____", "o": [["a", ".acc"], ["b", ".mp3"], ["c", ".mp4"], ["d", ".webm"], ["e", ".mkv"]], "a": "a b", "at": ".acc, .mp3"}, {"q": "Following are the values of http-equiv attribute of <meta> tag.", "o": [["a", "month"], ["b", "refresh"], ["c", "images"], ["d", "expires"], ["e", "week"]], "a": "b d", "at": "refresh, expires"}, {"q": "Other factor to rank the website higher are ________ and ______", "o": [["a", "Desktop friendly"], ["b", "Speed of the website"], ["c", "Creating robots.txt"], ["d", "No backlinks"], ["e", "No external links"]], "a": "b c", "at": "Speed of the website, Creating robots.txt"}, {"q": "The built-in Math object includes mathematical ___________ and __________", "o": [["a", "constants"], ["b", "functions"], ["c", "objects"], ["d", "values"], ["e", "no option"]], "a": "a b", "at": "constants, functions"}, {"q": "Following methods are used to create Array variable in JavaScript", "o": [["a", "var a = \"One, two\","], ["c", "array a = (\"One\", \"two\"),"], ["b", "var-a[\"One\",\"Two\",\"Three\"];"], ["d", "var a = new Array (\"One\",\"Two\",\"Three\");"], ["e", "var a = [\"One\",\"Two\",\"Three\"];"]], "a": "d e", "at": "var a = new Array (\"One\",\"Two\",\"Three\");, var a = [\"One\",\"Two\",\"Three\"];"}, {"q": "Example of SaaS are ______", "o": [["a", "GitHub"], ["b", "GCE"], ["c", "Dropbox"], ["d", "AWS"], ["e", "Microsoft Azure VM"]], "a": "a c", "at": "GitHub, Dropbox"}, {"q": "Form data can be submitted by ______ or ______ method.", "o": [["a", "Return"], ["b", "forward"], ["c", "GET"], ["d", "POST"], ["e", "server"]], "a": "c d", "at": "GET, POST"}, {"q": "Comments are of _______ and _____ type.", "o": [["a", "single line"], ["b", "no line"], ["c", "two line"], ["d", "multi-line"], ["e", "paragraph"]], "a": "a d", "at": "single line, multi-line"}, {"q": "The settlement phase consists of _______ and __________", "o": [["a", "Payment"], ["b", "Delivery"], ["c", "Pre-Sales"], ["d", "Execution"], ["e", "Invoice"]], "a": "a e", "at": "Payment, Invoice"}], "s5": [{"q": "Valid value of shape attribute of <area> tags are __________", "o": [["a", "rectangle"], ["b", "circle"], ["e", "poly"], ["c", "polygon"], ["d", "rect"], ["f", "triangle"]], "a": "b d e", "at": "circle, rect, poly"}, {"q": "PHP runs on following platforms", "o": [["a", "Systems"], ["d", "Excel"], ["b", "Words"], ["e", "Unix"], ["c", "Linux"], ["f", "Windows"]], "a": "c e f", "at": "Linux, Unix, Windows"}], "s6": {"A": [["a", "Credit cards"], ["b", "Mobile payments"], ["c", "Bank Transfer"], ["d", "E-Wallets"]], "B": [["1", "Money sent from one bank to another"], ["2", "Type of prepaid account in which user can store money"], ["3", "Cards used by customers to pay online"], ["4", "Forms of E-Commerce"], ["5", "Offers quick solution for customers to purchase on e-commerce websites."]]}, "s7": ["Define SEO", "Explain Keyword Search.", "Explain Neural Networks.", "What is Cloud Computing?", "Explain SaaS.", "Explain Encryption as a security measure in E-Commerce.", "What are the disadvantages of E-Commerce (any 4)?", "What is E-governance."], "s8a": ["Design a personal information form in html that accept Name, age, address, current status as Working or Non-Working and Educational Qualification. Buttons should be provided for clearing and submitting data.", "Write a html program to display Web designing in italic format and having underline using internal CSS. Add any two sentences about web disigning in green color."], "s8b": ["Write A JavaScript porogram to swap two numbers", "Write JavaScript code to print area of triangle."]}, {"n": 19, "s1": [{"q": "Using _____ attribute of <audio> tag the audio will start playing as soon as it is ready.", "a": "autoplay"}, {"q": "External Style Sheet uses ____________ tag on every page.", "a": "<link>"}, {"q": "Title content should be upto to ____ characters.", "a": "60"}, {"q": "_______ deals with enhancing the websites ranking, using interactive communities.", "a": "Social Media optimization"}, {"q": "________ method of math object returns the lowest valued number in a list of numbers.", "a": "min()"}, {"q": "_________ method of window object removes focus from the current window.", "a": "blur()"}, {"q": "GitHub is an example of _______", "a": "SaaS"}, {"q": "AI stands for _____________", "a": "Artificial Intelligence"}, {"q": "________ are specified after the function name, inside the parentheses.", "a": "arguments"}, {"q": "The ______ consists of many services exchange between business sectors and government.", "a": "G2B"}], "s2": [{"q": "Text, radio, checkbox, etc. are the controls used to collect user inputs.", "a": "TRUE"}, {"q": "Backlinks are website links that are stored for future references.", "a": "TRUE"}, {"q": "In Client side scripting, the script resides on client computer and that can run on the client.", "a": "TRUE"}, {"q": "For loop combines initializing, condition and loop iteration in single statement.", "a": "TRUE"}, {"q": "Cloud computing solutions are more portable.", "a": "TRUE"}, {"q": "Cookies store visited page on browser to optimize search.", "a": "TRUE"}, {"q": "PHP runs on client side.", "a": "FALSE"}, {"q": "A variable name can contain only alpha-numeric characters and underscores.", "a": "TRUE"}, {"q": "Encryption is of two types Symmetric and Asymmetric.", "a": "TRUE"}, {"q": "Reviewing salary payment records, applying for leave is the example of G2C", "a": "FALSE"}], "s3": [{"q": "The class name should not start with a _______", "o": [["a", "text-align"], ["b", "character"], ["c", "number"], ["d", "special symbol"]], "a": "c", "at": "number"}, {"q": "Absolute positioning property positions the element at the specified coordinates relative to screen _____ corner.", "o": [["a", "Top-left"], ["b", "Top-right"], ["c", "Top-bottom"], ["d", "Top-corner"]], "a": "a", "at": "Top-left"}, {"q": "SEM stands for _______________", "o": [["a", "Search Engine Marketing"], ["b", "Search Engine Manager"], ["d", "Search Engine Optimization"], ["c", "Search Engine Organizing"]], "a": "a", "at": "Search Engine Marketing"}, {"q": "________ SEO is concerned with information that is displayed to the end user.", "o": [["a", "On-page"], ["b", "Off-Page"], ["c", "White Hat"], ["d", "Black HAT"]], "a": "a", "at": "On-page"}, {"q": "________ property of Number object returns the minimum value.", "o": [["a", "MAX_VALUE"], ["b", "NaN"], ["c", "MIN_VALUE"], ["d", "Fixed"]], "a": "c", "at": "MIN_VALUE"}, {"q": "___________ are the actions done by users or an application that occurs on the webpage.", "o": [["a", "Events"], ["b", "Methods"], ["c", "Object"], ["d", "Functions"]], "a": "a", "at": "Events"}, {"q": "__________ imitate the brains array of interconnected neurons.", "o": [["a", "Machine learning vision"], ["b", "Neural network"], ["c", "Deep learning"], ["d", "Computer"]], "a": "b", "at": "Neural network"}, {"q": "_______ arrays are arrays containing one or more arrays.", "o": [["a", "Multi-dimensional"], ["b", "indexed"], ["c", "Associative"], ["d", "Numbered"]], "a": "a", "at": "Multi-dimensional"}, {"q": "_______ function converts the first character of each word in a string to upper case.", "o": [["a", "substr()"], ["b", "strtolower()"], ["c", "trim()"], ["d", "ucwords()"]], "a": "d", "at": "ucwords()"}, {"q": "On-line auction is example of _______ model.", "o": [["a", "C2B"], ["b", "B2C"], ["c", "B2B"], ["d", "C2C"]], "a": "d", "at": "C2C"}], "s4": [{"q": "Auto complete attribute of <input> tag has _______ and ______ values", "o": [["a", "on"], ["b", "off"], ["c", "start"], ["d", "stop"], ["e", "begin"]], "a": "a b", "at": "on, off"}, {"q": "To set the width and height of video following attributes of <video> tag are used:", "o": [["a", "top"], ["b", "bottom"], ["c", "width"], ["d", "height"], ["e", "middle"]], "a": "c d", "at": "width, height"}, {"q": "List item starts with <li> tag in _______ and _______ tags.", "o": [["a", "<dd>"], ["b", "<dt>"], ["c", "<ol>"], ["d", "<ul>"], ["e", "<dl>"]], "a": "c d", "at": "<ol>, <ul>"}, {"q": "Social Media Optimization deals with enhancing the websites ranking using ________ and _______", "o": [["a", "Blogs"], ["b", "E-commerce website"], ["c", "Facebook"], ["d", "Wikipedia"], ["e", "Banking"]], "a": "a c", "at": "Blogs, Facebook"}, {"q": "Following are the methods of Array object in JavaScript __________", "o": [["a", "index"], ["b", "length"], ["c", "forEach()"], ["d", "isArray()"], ["e", "isNumber()"]], "a": "c d", "at": "forEach(), isArray()"}, {"q": "There are two types of Scripting _______", "o": [["a", "Server side"], ["c", "Browser side"], ["b", "My side"], ["d", "Client side"], ["e", "Media side"]], "a": "a d", "at": "Server side, Client side"}, {"q": "Primary service models of cloud computing are ______", "o": [["a", "SaaS"], ["b", "PaaS"], ["c", "FaaS"], ["d", "DaaS"], ["e", "CaaS"]], "a": "a b", "at": "SaaS, PaaS"}, {"q": "A variable starts with the _____ sign followed by _____ of the variable.", "o": [["a", "$"], ["b", "#"], ["c", "name"], ["d", "value"], ["e", "="]], "a": "a c", "at": "$, name"}, {"q": "Control structures in PHP are ________", "o": [["a", "for"], ["c", "for each"], ["b", "if statement"], ["d", "if else statement"], ["e", "loop"]], "a": "b d", "at": "if statement, if else statement"}, {"q": "Following are forms of E-Commerce", "o": [["a", "EDI"], ["b", "E-Governance"], ["c", "M-Governance"], ["d", "E-Commerce"], ["e", "Social Commerce"]], "a": "c e", "at": "M-Governance, Social Commerce"}], "s5": [{"q": "Following are the valid CSS properties _____", "o": [["a", "mg-color"], ["d", "background0image"], ["b", "bg-color"], ["e", "background-color"], ["c", "color"], ["f", "fg-color"]], "a": "c d e", "at": "color, background0image, background-color"}, {"q": "Methods of Document Object Model are __________", "o": [["a", "write()"], ["b", "getElementById()"], ["c", "URL"], ["d", "head"], ["f", "writeln()"], ["e", "SRC"]], "a": "a b f", "at": "write(), getElementById(), writeln()"}], "s6": {"A": [["a", "Universal Selector"], ["b", "Selector"], ["c", "Pattern"], ["d", "<input type=\"range\">"]], "B": [["1", "It indicates the HTML element you want to style"], ["2", "specifies regular expression to check input values"], ["3", "Defines a week control"], ["4", "Defines a range control"], ["5", "Used as wild character"]]}, "s7": ["Explain White Hat technique.", "Define SEO", "What is Machine Learning and Deep Learning?", "List the models of Cloud Computing.", "Explain IaaS.", "Explain E-wallets in short.", "What is E-governance.", "Which are the 4 phases of E-Commerce?"], "s8a": ["Write html code to display a text World is Beautiful having font size 35, spacing between the letters using CSS.", "Write Program using HTML with following CSS specifications: a) The background colour of the company name should be in green. b) The text colour of the company name should be red. c) The heading should be large with font \"Comic Sans MS\". d) The description of the company should be displayed in blue colour in a paragraph."], "s8b": ["Write JavaScript code to accept a number and display the cube of a given number when mouse is placed over button.", "Write JavaScript code to print square of a accepted number."]}, {"n": 20, "s1": [{"q": "The _______ attribute sets the height of the video player.", "a": "height"}, {"q": "<met http-equiv=\"________\">, specifies the character encoding for the document.", "a": "content- type"}, {"q": "HTML programs should start with ______", "a": "<!doctype html>"}, {"q": "_________ SEO include link building, increasing link popularity by submitting open directories.", "a": "Off-Page"}, {"q": "________ method of math object returns the next integer less than or equal to a given number.", "a": "floor()"}, {"q": "_________ method of array object joins two or more arrays and returns a copy of the joined arrays.", "a": "concat()"}, {"q": "IoT stands for _______", "a": "Internet of Things"}, {"q": "_________ is more efficient and inexpensive than other cloud solution.", "a": "public cloud"}, {"q": "_______ function replaces some characters with some other characters in a string.", "a": "str_replace()"}, {"q": "A customer can do shopping online using ______________ type of E-Commerce.", "a": "B2C"}], "s2": [{"q": "Multiple attribute specifies that the user is allowed to enter more than one value in the <input> element.", "a": "TRUE"}, {"q": "Backlinks are links on one website that, when clicked, take the user to another site.", "a": "TRUE"}, {"q": "onKeyPress, onKeyDown are keyboard events.", "a": "TRUE"}, {"q": "In Server side scripting the scripts resides on web server.", "a": "TRUE"}, {"q": "In IaaS enterprises saves the cost of buying and maintaining their own hardware.", "a": "TRUE"}, {"q": "echo keyword is used to display text on web page.", "a": "TRUE"}, {"q": "A variable declared outside a function has a GLOBAL SCOPE.", "a": "TRUE"}, {"q": "StrLength() function returns the length of a string.", "a": "FALSE"}, {"q": "EDI is computer-to-computer interchange of strictly formatted documents via telecommunications or physically transported on electronic storage media.", "a": "TRUE"}, {"q": "Encryption converts plain text into coded form of data.", "a": "TRUE"}], "s3": [{"q": "The _________ attribute of <input> tag act as a temporary label showing the purpose of a text field without requiring a label tag.", "o": [["a", "pattern"], ["b", "autofocus"], ["c", "autocomplete"], ["d", "placeholder"]], "a": "d", "at": "placeholder"}, {"q": "___________ property is used to add strike through marks, underline, overline, etc.", "o": [["a", "text-align"], ["b", "text-decoration"], ["c", "text-color"], ["d", "text-beautify"]], "a": "b", "at": "text-decoration"}, {"q": "__________ includes duplicate content.", "o": [["a", "On-page"], ["b", "Off-Page"], ["c", "White Hat"], ["d", "Black HAT"]], "a": "d", "at": "Black HAT"}, {"q": "_______ is an online program or software that helps users to search for information on World Wide Web.", "o": [["a", "Search Engine"], ["b", "Website"], ["c", "Application"], ["d", "API"]], "a": "a", "at": "Search Engine"}, {"q": "_________ method of date object sets the day of the month.", "o": [["a", "setHours()"], ["b", "setTime()"], ["c", "setDate()"], ["d", "setMinutes()"]], "a": "c", "at": "setDate()"}, {"q": "_______ method of math object returns a random number between 0 and 1.", "o": [["a", "pow()"], ["b", "random()"], ["c", "sqrt()"], ["d", "floor()"]], "a": "b", "at": "random()"}, {"q": "The internet of things is the ________ of physical devices, vehicles, home appliances, etc.", "o": [["a", "collection"], ["b", "network"], ["c", "relation"], ["d", "group"]], "a": "a", "at": "collection"}, {"q": "A _________ is a computer system that serves as a central repository of data and programs.", "o": [["a", "Server"], ["b", "Network"], ["c", "Client"], ["d", "Object"]], "a": "a", "at": "Server"}, {"q": "_______ statement allows programmer to make decisions based on either this or that decision.", "o": [["a", "loop"], ["b", "if else"], ["c", "variable"], ["d", "method"]], "a": "b", "at": "if else"}, {"q": "__________ commerce trading activities are online via the internet and can be considered automatic.", "o": [["a", "Electronic"], ["b", "Traditional"], ["c", "Digital"], ["d", "Divisional"]], "a": "a", "at": "Electronic"}], "s4": [{"q": "Image maps are of two types __________", "o": [["a", "My side"], ["b", "client side"], ["c", "host side"], ["d", "server side"], ["e", "mid server"]], "a": "b d", "at": "client side, server side"}, {"q": "Charset attribute of <meta> tag use _________ for Indian characters and _________ for Chinese character.", "o": [["a", "UTF-8"], ["b", "Big5"], ["c", "UTF-2"], ["d", "Big B"], ["e", "UEFT-8"]], "a": "a b", "at": "UTF-8, Big5"}, {"q": "Following are the values of Display properties _______", "o": [["a", "Middle"], ["c", "Block"], ["d", "top"], ["b", "Inline"], ["e", "bottom"]], "a": "b c", "at": "Inline, Block"}, {"q": "Social Media Optimization deals with enhancing the websites ranking using ________ and _______", "o": [["a", "Blogs"], ["b", "E-commerce website"], ["c", "Facebook"], ["d", "Wikipedia"], ["e", "Banking"]], "a": "a c", "at": "Blogs, Facebook"}, {"q": "The Date object is used to create ___________ and ___________", "o": [["a", "date"], ["b", "string"], ["c", "Time"], ["d", "Number"], ["e", "Array"]], "a": "a c", "at": "date, Time"}, {"q": "Different ways to create new Date object are __________", "o": [["a", "var d = new Date();"], ["b", "var d = Date()"], ["c", "var d = month()"], ["d", "var d = new Date (DateString);"], ["e", "var d = day()"]], "a": "a d", "at": "var d = new Date();, var d = new Date (DateString);"}, {"q": "Following are the type of cloud:", "o": [["a", "Public Cloud"], ["b", "Private Cloud"], ["c", "Personal Cloud"], ["e", "SAP"], ["d", "Secure Cloud"]], "a": "a b", "at": "Public Cloud, Private Cloud"}, {"q": "Control structures in PHP are ________", "o": [["a", "for"], ["c", "for each"], ["b", "if statement"], ["d", "if else statement"], ["e", "loop"]], "a": "b d", "at": "if statement, if else statement"}, {"q": "A variable starts with the _____ sign followed by _____ of the variable.", "o": [["a", "$"], ["c", "name"], ["b", "#"], ["d", "value"], ["e", "="]], "a": "a c", "at": "$, name"}, {"q": "Common forms of E-Commerce are ___________", "o": [["a", "Local Commerce"], ["c", "National Commerce"], ["b", "M-Commerce"], ["d", "Social Commerce"], ["e", "Govern Commerce"]], "a": "b d", "at": "M-Commerce, Social Commerce"}], "s5": [{"q": "Give correct values for type attribute of <UL> tag.", "o": [["a", "rect"], ["d", "circle"], ["b", "disc"], ["e", "square"], ["c", "A"], ["f", "I"]], "a": "b d e", "at": "disc, circle, square"}, {"q": "Properties of Number objects are ________", "o": [["a", "length"], ["d", "MIN_VALUE"], ["b", "onblur"], ["e", "MAX_VALUE"], ["c", "onfocus"], ["f", "NaN"]], "a": "d e f", "at": "MIN_VALUE, MAX_VALUE, NaN"}], "s6": {"A": [["a", "Credit cards"], ["b", "Mobile payments"], ["c", "Bank Transfer"], ["d", "E-Wallets"]], "B": [["1", "Money sent from one bank to another"], ["2", "Type of prepaid account in which user can store money"], ["3", "Cards used by customers to pay online"], ["4", "Forms of E-Commerce"], ["5", "Offers quick solution for customers to purchase on e-commerce websites."]]}, "s7": ["Explain SEO Backlinks.", "Explain how could you optimize image.", "What are the disadvantages of AI?", "Explain SaaS.", "Explain advantages of IoT.", "Which are the 4 phases of E-Commerce?", "What is Trade cycle? What is aftersales phase of Trade cycle?", "Explain Digital Signature as security measure in E-Commerce."], "s8a": ["Write a html program to accept Name of the Employee (cannot be blank), Email Id of the Employee, Salary (maximum 50000). The data should be sent to the server.", "Write html program to create a form to accept students roll no (in number format), Unit test marks(maximum 25 marks), Terminal exam marks (maximum 50 marks). Include the name of the Subject teacher and send the data to the server.`"], "s8b": ["Write JavaScript code to take a input of string and reverse the string in output.", "Write JavaScript code to print multiplication table of 3."]}]</script>
+<script>
+(()=>{
+const P=JSON.parse($('#pyqdata').textContent);
+const sec=make('section',{className:'panel',id:'pyq'});$('#questions').after(sec);
+make('h2',{textContent:'🗂️ Previous year question papers (80 marks)'},sec);
+make('p',{className:'info',textContent:'9 solved papers. Tap Show answer under any question. Answers are copied as printed in the source papers, so check any doubtful one with your textbook. Match-the-columns and the short-answer and program questions have no printed answers: use the chapter notes and the practical solutions.'},sec);
+const chips=make('div',{className:'chips'},sec),bar=make('div',{className:'solrow'},sec),out=make('div',{},sec);
+const all=make('button',{type:'button',className:'btn soft',textContent:'Show all answers'},bar);let showAll=false;
+const T=[['s1','Q.1 Fill in the blanks','10 marks'],['s2','Q.2 True or false','10 marks'],['s3','Q.3 Multiple choice: select 1 answer','10 marks'],['s4','Q.4 Multiple choice: select 2 answers','20 marks'],['s5','Q.5 Multiple choice: select 3 answers','6 marks'],['s6','Q.6 Match the columns','4 marks'],['s7','Q.7 Short answers: any 5','10 marks'],['s8a','Q.8 A. Write a program: any 1','5 marks'],['s8b','Q.8 B. Write a JavaScript program: any 1','5 marks']];
+const btns=P.map(x=>make('button',{type:'button',className:'btn',textContent:'Paper '+x.n,onclick:()=>show(x)},chips));
+function show(x){btns.forEach((b,i)=>{const on=P[i]===x;b.classList.toggle('primary',on);b.setAttribute('aria-pressed',on)});
+showAll=false;all.textContent='Show all answers';out.textContent='';
+make('h3',{textContent:'Paper '+x.n+' · 80 marks'},out);
+T.forEach(([k,title,m],ti)=>{const d=make('details',{open:ti===0},out);make('summary',{textContent:title+' ['+m+']'},d);const v=x[k];
+if(k==='s6'){const g=make('div',{className:'two'},d),a=make('ul',{},g),b=make('ul',{},g);
+if(v.raw){make('p',{textContent:v.raw},d)}else{v.A.forEach(r=>make('li',{textContent:r[0]+') '+r[1]},a));v.B.forEach(r=>make('li',{textContent:r[0]+'. '+r[1]},b))}return}
+const ol=make('ol',{},d);
+v.forEach(it=>{const li=make('li',{},ol);
+if(typeof it==='string'){li.textContent=it;return}
+make('div',{textContent:it.q},li);
+if(it.o&&it.o.length){const u=make('ul',{className:'opts'},li);it.o.forEach(o=>make('li',{textContent:o[0]+') '+o[1]},u))}
+const ans=make('div',{className:'ans',hidden:true,textContent:'✔ Answer: '+(it.at?it.at+' ('+it.a+')':it.a)},li);
+const b=make('button',{type:'button',className:'btn soft sm',textContent:'Show answer',onclick:()=>{ans.hidden=!ans.hidden;b.textContent=ans.hidden?'Show answer':'Hide answer'}},li);
+})})}
+all.onclick=()=>{showAll=!showAll;all.textContent=showAll?'Hide all answers':'Show all answers';
+out.querySelectorAll('.ans').forEach(a=>{a.hidden=!showAll;const b=a.nextElementSibling;if(b)b.textContent=showAll?'Hide answer':'Show answer'})};
+show(P[0]);
+document.getElementById('revision')?.remove();
+})();
+</script>
+<script>
+(()=>{const nav=$('nav'),links=[...nav.querySelectorAll('a[href^="#"]')],secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+let cur=null;
+const mark=a=>{if(a===cur)return;cur=a;links.forEach(l=>{const on=l===a;l.classList.toggle('active',on);if(on)l.setAttribute('aria-current','true');else l.removeAttribute('aria-current')});
+if(a){const r=a.getBoundingClientRect(),n=nav.getBoundingClientRect();if(r.left<n.left||r.right>n.right)nav.scrollTo({left:a.offsetLeft-20,behavior:'smooth'})}};
+const spy=()=>{let hit=0;secs.forEach((e,i)=>{if(e&&e.getBoundingClientRect().top<=110)hit=i});mark(links[hit])};
+let q;addEventListener('scroll',()=>{cancelAnimationFrame(q);q=requestAnimationFrame(spy)},{passive:true});
+links.forEach(a=>a.addEventListener('click',()=>mark(a)));spy();})();
+</script>
+</body>
+</html>
